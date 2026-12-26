@@ -17,8 +17,19 @@ sha256sum -c "$here/bash-sums.txt"
 tar -xzf bash-5.3.tar.gz
 cd bash-5.3
 for patchfile in ../bash53-*; do patch -p0 < "$patchfile"; done
+# In a HarmonyOS utility process /etc/profile may be a system link whose
+# target is not readable. Continue with the user's normal login files.
+python3 - <<'PATCH'
+from pathlib import Path
+shell = Path('shell.c')
+source = shell.read_text()
+anchor = '  maybe_execute_file (SYS_PROFILE, 1);'
+if source.count(anchor) != 1:
+    raise SystemExit('Unexpected Bash profile loader')
+shell.write_text(source.replace(anchor, '  if (access (SYS_PROFILE, R_OK) == 0)\n  ' + anchor))
+PATCH
 cp "$here"/{bash.sh,bash-sums.txt} .
-tar -czf "$out/hg-bash-5.3.20-source.tar.gz" -C "$work" bash-5.3
+tar -czf "$out/hg-bash-5.3.20-r2-source.tar.gz" -C "$work" bash-5.3
 CC=musl-gcc CFLAGS="-O2 -ffile-prefix-map=$work=/usr/src" LDFLAGS="-static" ./configure \
   --enable-static-link --disable-readline --disable-nls --without-bash-malloc \
   --disable-rpath --disable-progcomp --prefix=/usr
@@ -27,5 +38,5 @@ strip bash
 ./bash --norc --noprofile -c 'echo "$BASH_VERSION"'
 if readelf -l bash | grep INTERP; then exit 1; fi
 cp /usr/share/doc/musl/copyright MUSL-COPYRIGHT
-tar --mtime=@0 --owner=0 --group=0 -czf "$out/hg-bash-5.3.20-arm64.tar.gz" bash COPYING MUSL-COPYRIGHT
+tar --mtime=@0 --owner=0 --group=0 -czf "$out/hg-bash-5.3.20-r2-arm64.tar.gz" bash COPYING MUSL-COPYRIGHT
 sha256sum "$out"/*
