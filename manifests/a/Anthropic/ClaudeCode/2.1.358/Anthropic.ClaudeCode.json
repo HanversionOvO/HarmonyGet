@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Anthropic.ClaudeCode",
+  "PackageVersion": "2.1.358",
+  "PackageRevision": 1,
+  "PackageName": "Claude Code",
+  "Publisher": "Anthropic",
+  "PackageUrl": "https://code.claude.com/docs/en/setup",
+  "License": "Proprietary",
+  "Command": "claude",
+  "Harness": "claude-code",
+  "Notes": "使用独立运行库启动官方 ARM64 原生程序。MKAgent 另行管理 Claude Agent SDK。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.358.tgz",
+  "InstallerSha256": "481284aeba50821b2ba3dbd10a9e94e348f85ccc3133b9b8b50ac80123693844",
+  "RelativeFilePath": "package/claude",
+  "Runtime": "hg-glibc"
+}

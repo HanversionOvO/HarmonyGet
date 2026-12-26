@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "OpenAI.Codex",
+  "PackageVersion": "0.180.0",
+  "PackageRevision": 1,
+  "PackageName": "Codex CLI",
+  "Publisher": "OpenAI",
+  "PackageUrl": "https://developers.openai.com/codex/cli/",
+  "License": "Apache-2.0",
+  "Command": "codex",
+  "Harness": "codex",
+  "Notes": "使用 stdio 启动 app-server，关闭自动启动守护进程。鸿蒙不提供 Linux 的 bubblewrap 沙箱，部分工具调用可能受限。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-unknown-linux-musl.tar.gz",
+  "InstallerSha256": "4ed8e88d543f90fb5d695303f739f3ec50a515cf1d8cf04f6c24e3d5c9b7409c",
+  "RelativeFilePath": "codex-aarch64-unknown-linux-musl",
+  "Runtime": "static"
+}

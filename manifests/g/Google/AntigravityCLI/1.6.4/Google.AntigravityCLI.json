@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Google.AntigravityCLI",
+  "PackageVersion": "1.6.4",
+  "PackageRevision": 1,
+  "PackageName": "Google Antigravity CLI",
+  "Publisher": "Google",
+  "PackageUrl": "https://antigravity.google/docs/cli",
+  "License": "Proprietary",
+  "Command": "agy",
+  "Harness": "antigravity",
+  "Notes": "使用独立运行库启动官方 ARM64 程序。沿用上游权限确认。Shell 工具可能需要单独安装 Bash。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz",
+  "InstallerSha256": "eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564",
+  "RelativeFilePath": "antigravity",
+  "Runtime": "hg-glibc"
+}

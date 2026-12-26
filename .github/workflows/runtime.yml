@@ -2,9 +2,10 @@ name: Build HarmonyOS runtime
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
-      - runtime/**
-      - .github/workflows/runtime.yml
+      - runtime/prepare.py
+      - runtime/build.sh
 permissions:
   contents: read
 jobs:

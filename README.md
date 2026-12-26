@@ -1,0 +1,97 @@
+# HarmonyGet
+
+在 HarmonyOS PC 上安装和管理命令行工具。第一批软件包面向 Codex、Claude Code 和 Google Antigravity CLI。终端、编辑器和 MKAgent 可以使用同一套命令。
+
+[下载](https://github.com/HanversionOvO/HarmonyGet/releases/latest) · [包清单](./manifests) · [运行库源码](https://github.com/HanversionOvO/HarmonyGet/releases/tag/runtime-v2.44.1) · [问题反馈](https://github.com/HanversionOvO/HarmonyGet/issues)
+
+## 快速开始
+
+首版面向 HarmonyOS PC ARM64。需要支持外部程序执行的终端、用户目录写权限和网络连接。安装器使用系统自带的 sh、curl、tar 和 sha256sum。客户端和首批 CLI 不需要预先安装 HarmonyBrew、Node.js、Python 或 MKAgent。
+
+```sh
+curl -fsSL https://github.com/HanversionOvO/HarmonyGet/releases/latest/download/install.sh -o install-harmonyget.sh
+sh install-harmonyget.sh
+eval "$("$HOME/.harmonyget/bin/harmonyget" shellenv)"
+harmonyget search
+```
+
+可先检查下载的脚本再执行。脚本会核对发行包的 SHA-256，在用户目录中安装客户端、签名工具和许可证。脚本不会改动 Shell 配置文件。
+
+```sh
+harmonyget install codex
+harmonyget install claude
+harmonyget install agy
+harmonyget list
+harmonyget verify --all
+```
+
+### 在终端长期启用
+
+将下面一行放入 zsh 的 `~/.zshrc`、bash 的 `~/.bashrc` 或 sh 的 `~/.profile`。如果同时使用其他包管理器，请把此行放在它们的环境设置之后。
+
+```sh
+eval "$("$HOME/.harmonyget/bin/harmonyget" shellenv)"
+```
+
+fish 使用 `$HOME/.harmonyget/bin/harmonyget shellenv fish | source`。自定义安装路径时，先导出 `HARMONYGET_HOME` 为独立的绝对目录，并在上述命令中相应修改路径。
+
+`shellenv` 导出 `HARMONYGET_HOME` 和 `HARMONYGET_PREFIX`，把该目录下的 `bin` 放到 PATH 首位。重复调用会合并相同的 HarmonyGet 路径。它保留其他命令目录的顺序，不修改全局动态库搜索路径。
+
+## 首批软件包
+
+| 包 ID | 命令 | MKAgent Harness | 首版 | 实机验证 |
+| --- | --- | --- | --- | --- |
+| `OpenAI.Codex` | `codex` | `codex` | 0.180.0-r1 | app-server 初始化 |
+| `Anthropic.ClaudeCode` | `claude` | `claude-code` | 2.1.358-r1 | stream-json 控制通道初始化 |
+| `Google.AntigravityCLI` | `agy` | `antigravity` | 1.6.4-r1 | ACP 初始化 |
+
+`r1` 表示 HarmonyGet 的适配修订号。三个程序都直接从各厂商发布的 ARM64 归档获取，在本机校验、提取和签名。仅分发适配器、清单、独立运行库和构建工具。上游软件遵守各自的许可和服务条款。
+
+- Codex 使用 OpenAI 发布的静态 musl 程序。为适应鸿蒙共享目录对 Unix 套接字的限制，启动器关闭守护进程自动启动和后台更新。
+- Claude Code 使用 Anthropic 发布的原生 Linux ARM64 程序。AGY 使用 Google 发布的 Linux ARM64 程序。两者使用从 GNU libc 2.44 源码独立构建的运行库，由启动器按进程加载。启动器关闭应用自更新，避免覆盖已适配的程序。
+- 测试设备为 HarmonyOS 7 ARM64。验证覆盖安装、版本查询和协议握手。登录、模型调用和所有工具操作仍需结合账号和设备环境验证。Codex 会报告缺少 Linux bubblewrap，依赖 Linux 沙箱的工具可能不可用。AGY 部分 Shell 操作需要 Bash。HarmonyGet 不自动关闭工具审批或放宽沙箱设置。
+- MKAgent 所需的 SDK、账号及模型服务分别管理。使用应用内自定义 CLI 路径时，指向 `~/.harmonyget/bin` 中的命令入口，以便使适配设置生效。
+
+## 命令
+
+```sh
+harmonyget show --id OpenAI.Codex
+harmonyget install -e --id OpenAI.Codex --version 0.180.0
+harmonyget list --json
+harmonyget source list
+harmonyget source update
+harmonyget upgrade
+harmonyget upgrade --all
+harmonyget verify claude
+harmonyget install claude --force
+harmonyget uninstall agy
+```
+
+`upgrade` 显示可用升级，加包名或 `--all` 才会执行。强制重装可修复受损文件或切换清单中的版本。卸载仅移除该包的托管命令和版本目录，保留账号、会话及其他包管理器安装的程序。卸载后，PATH 中后续的同名程序可能重新生效。
+
+## 来源与安装边界
+
+参考 [WinGet 的 portable 设计](https://github.com/microsoft/winget-cli/issues/182) 和 [winget-pkgs](https://github.com/microsoft/winget-pkgs/tree/master/manifests) 的分层清单。HarmonyGet 采用独立的 JSON 格式和鸿蒙启动器，仅识别客户端已经实现的适配类型。
+
+1. 客户端内置一份清单。运行 `source update` 从本仓库最新正式 Release 拉取 `catalog.json`，通过字段、版本、命令名和厂商 URL 校验后替换本地索引。信任根为本仓库及其 HTTPS 发布渠道。
+2. 安装前用 SHA-256 校验下载文件和本机缓存。只解包清单指定的普通文件，拒绝同名重复条目和软硬链接。清单中不能提供任意安装脚本。
+3. 在新目录中完成鸿蒙 ELF 签名、隔离环境版本检查及安装记录写入，再原子切换命令链接。安装失败时保留原入口。缓存位于 `~/.harmonyget/cache`，可在无安装任务时删除。
+4. `verify` 比对本机安装记录和程序、启动器、运行库的摘要，用于发现意外变动。安装记录和文件同属当前用户，无法抵御同时篡改两者的攻击。
+
+## 维护与构建
+
+开发依赖 Go 1.24 或更高版本、Python 3、Bash 及常见归档工具。发布脚本在 HarmonyOS ARM64 主机上执行。它从校验过的 [ohos-selfsign 3.1.1](https://github.com/hqzing/ohos-selfsign/tree/v3.1.1) 源码构建签名工具，发行包包含工具的 0BSD 许可证和 Go 许可证。
+
+```sh
+python3 scripts/catalog.py --check
+go test ./...
+go vet ./...
+bash scripts/release.sh
+python3 scripts/probe.py
+```
+
+`scripts/probe.py` 需先安装三款 CLI。它使用临时 HOME 和最小 PATH，不提供用户凭据，不发送模型提示。
+
+新版本在 `manifests/首字母/发布者/名称/版本/` 增加清单，核对厂商公布的摘要，运行 `python3 scripts/catalog.py` 重建索引。新增安装类型还需更新 `catalog.go` 的允许列表、启动器与测试。发布前请在实机上通过协议握手。
+
+独立运行库的构建入口为 [runtime/build.sh](./runtime/build.sh)。GitHub Actions 使用 ARM64 Linux 构建，并同时提供修改后的完整源码及上游许可证。详见 [运行库说明](./runtime/README.md)。

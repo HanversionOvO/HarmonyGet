@@ -1,0 +1,62 @@
+{
+  "SchemaVersion": 1,
+  "Packages": [
+    {
+      "PackageIdentifier": "Anthropic.ClaudeCode",
+      "PackageVersion": "2.1.358",
+      "PackageRevision": 1,
+      "PackageName": "Claude Code",
+      "Publisher": "Anthropic",
+      "PackageUrl": "https://code.claude.com/docs/en/setup",
+      "License": "Proprietary",
+      "Command": "claude",
+      "Harness": "claude-code",
+      "Notes": "使用独立运行库启动官方 ARM64 原生程序。MKAgent 另行管理 Claude Agent SDK。",
+      "Architecture": "arm64",
+      "InstallerType": "tar.gz",
+      "NestedInstallerType": "portable",
+      "InstallerUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.358.tgz",
+      "InstallerSha256": "481284aeba50821b2ba3dbd10a9e94e348f85ccc3133b9b8b50ac80123693844",
+      "RelativeFilePath": "package/claude",
+      "Runtime": "hg-glibc"
+    },
+    {
+      "PackageIdentifier": "Google.AntigravityCLI",
+      "PackageVersion": "1.6.4",
+      "PackageRevision": 1,
+      "PackageName": "Google Antigravity CLI",
+      "Publisher": "Google",
+      "PackageUrl": "https://antigravity.google/docs/cli",
+      "License": "Proprietary",
+      "Command": "agy",
+      "Harness": "antigravity",
+      "Notes": "使用独立运行库启动官方 ARM64 程序。沿用上游权限确认。Shell 工具可能需要单独安装 Bash。",
+      "Architecture": "arm64",
+      "InstallerType": "tar.gz",
+      "NestedInstallerType": "portable",
+      "InstallerUrl": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz",
+      "InstallerSha256": "eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564",
+      "RelativeFilePath": "antigravity",
+      "Runtime": "hg-glibc"
+    },
+    {
+      "PackageIdentifier": "OpenAI.Codex",
+      "PackageVersion": "0.180.0",
+      "PackageRevision": 1,
+      "PackageName": "Codex CLI",
+      "Publisher": "OpenAI",
+      "PackageUrl": "https://developers.openai.com/codex/cli/",
+      "License": "Apache-2.0",
+      "Command": "codex",
+      "Harness": "codex",
+      "Notes": "使用 stdio 启动 app-server，关闭自动启动守护进程。鸿蒙不提供 Linux 的 bubblewrap 沙箱，部分工具调用可能受限。",
+      "Architecture": "arm64",
+      "InstallerType": "tar.gz",
+      "NestedInstallerType": "portable",
+      "InstallerUrl": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-unknown-linux-musl.tar.gz",
+      "InstallerSha256": "4ed8e88d543f90fb5d695303f739f3ec50a515cf1d8cf04f6c24e3d5c9b7409c",
+      "RelativeFilePath": "codex-aarch64-unknown-linux-musl",
+      "Runtime": "static"
+    }
+  ]
+}
