@@ -136,6 +136,9 @@ func fakeStage(root, dir string, p Package) error {
 	r := receipt{p, map[string]string{}}
 	for _, n := range files(p) {
 		file := filepath.Join(dir, n)
+		if err := os.MkdirAll(filepath.Dir(file), 0700); err != nil {
+			return err
+		}
 		if e := os.WriteFile(file, []byte("mock"), 0755); e != nil {
 			return e
 		}
@@ -294,5 +297,81 @@ func TestAgentCompanions(t *testing.T) {
 	}
 	if b, _ := os.ReadFile(unknown); string(b) != "unknown" {
 		t.Fatal("modified unknown input")
+	}
+}
+
+func TestCodexSystemTrust(t *testing.T) {
+	p := sample(t)
+	dir := filepath.Join(t.TempDir(), "test's dir")
+	if err := os.Mkdir(dir, 0700); err != nil {
+		t.Fatal(err)
+	}
+	candidate := filepath.Join(dir, "roots.pem")
+	alternate := filepath.Join(dir, "fallback.pem")
+	for _, file := range []string{candidate, alternate} {
+		if err := os.WriteFile(file, []byte("test root file path"), 0600); err != nil {
+			t.Fatal(err)
+		}
+	}
+	script := launcher(p, dir)
+	script = strings.Replace(script, "/system/etc/ssl/certs/cacert.pem", shellQuote(alternate), 1)
+	script = strings.Replace(script, "/etc/ssl/certs/cacert.pem", shellQuote(candidate), 1)
+	run := filepath.Join(dir, "run")
+	if err := os.WriteFile(run, []byte(script), 0755); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(filepath.Join(dir, "codex"), []byte("#!/bin/sh\necho \"${CODEX_CA_CERTIFICATE:-}|${SSL_CERT_FILE:-}|${SSL_CERT_DIR:-}\"\n"), 0755); err != nil {
+		t.Fatal(err)
+	}
+	check := func(want string, env ...string) {
+		t.Helper()
+		cmd := exec.Command(run, "--version")
+		cmd.Env = append([]string{"PATH=/no/external/tools"}, env...)
+		if b, e := cmd.CombinedOutput(); e != nil || strings.TrimSpace(string(b)) != want {
+			t.Fatalf("got %q (%v), want %q", b, e, want)
+		}
+	}
+	check(candidate + "||")
+	check(candidate+"||", "SSL_CERT_FILE=", "CODEX_CA_CERTIFICATE=")
+	check("/custom.pem||", "CODEX_CA_CERTIFICATE=/custom.pem")
+	check("|/my.pem|", "SSL_CERT_FILE=/my.pem")
+	check("||/my/certs", "SSL_CERT_DIR=/my/certs")
+	if err := os.Remove(candidate); err != nil {
+		t.Fatal(err)
+	}
+	check(alternate + "||")
+	if err := os.Remove(alternate); err != nil {
+		t.Fatal(err)
+	}
+	check("||")
+}
+
+func TestCodexCompatibility(t *testing.T) {
+	p := sample(t)
+	for _, part := range []string{"shell/bash", "codex-code-mode-host"} {
+		if !strings.Contains(strings.Join(files(p), ","), part) {
+			t.Fatal("missing companion", part)
+		}
+	}
+	legacy := p
+	legacy.PackageRevision = 3
+	if legacy.needsBash() || strings.Contains(strings.Join(files(legacy), ","), "shell/bash") {
+		t.Fatal("changed legacy receipts")
+	}
+	f := filepath.Join(t.TempDir(), "unknown")
+	if err := os.WriteFile(f, []byte("untouched"), 0600); err != nil {
+		t.Fatal(err)
+	}
+	if adaptCodex(f) == nil {
+		t.Fatal("accepted unsupported Codex")
+	}
+	if b, e := os.ReadFile(f); e != nil || string(b) != "untouched" {
+		t.Fatal("changed unknown executable")
+	}
+	command := launcher(p, "/test/dir")
+	for _, arg := range []string{"danger-full-access", "--no-sandbox", "--sandbox", "--ask-for-approval", "--dangerously", "--yolo"} {
+		if strings.Contains(command, arg) {
+			t.Fatal("launcher overrode tool policy", arg)
+		}
 	}
 }

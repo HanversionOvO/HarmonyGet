@@ -41,15 +41,17 @@ fish 使用 `$HOME/.harmonyget/bin/harmonyget shellenv fish | source`。自定�
 
 | 包 ID | 命令 | MKAgent Harness | 版本 | 实机验证 |
 | --- | --- | --- | --- | --- |
-| `OpenAI.Codex` | `codex` | `codex` | 0.180.0-r3 | Code Mode 主机启动、app-server 线程创建 |
+| `OpenAI.Codex` | `codex` | `codex` | 0.180.0-r5 | Code Mode 主机启动、app-server 线程创建、HTTPS 连通性 |
 | `Anthropic.ClaudeCode` | `claude` | `claude-code` | 2.1.358-r3 | stream-json 初始化和本机 Bash 工具调用 |
 | `Google.AntigravityCLI` | `agy` | `antigravity` | 1.6.4-r4 | ACP 新建会话与模型列表 |
 
 版本末尾的 `r` 和数字表示 HarmonyGet 的适配修订号。三个程序都直接从各厂商发布的 ARM64 归档获取，在本机校验、提取和签名。仅分发适配器、清单、独立运行库和构建工具。上游软件遵守各自的许可和服务条款。
 
 - Codex 使用 OpenAI 发布的静态 musl 程序，同一归档中的 `codex-code-mode-host` 与主程序一起安装、校验和更新。为适应鸿蒙共享目录对 Unix 套接字的限制，启动器关闭守护进程自动启动和后台更新。
+- Codex 在启动工具子进程时，鸿蒙会终止调用 Linux `close_range` 的进程。从 0.180.0-r5 起，安装器让该版本的两个调用位置使用 [Codex 自带的逐项清理算法](https://github.com/openai/codex/blob/rust-v0.180.0/codex-rs/utils/pty/src/linux_fds.rs)。该算法检查 `/proc/self/fd`，为需要关闭的文件描述符设置 `FD_CLOEXEC`。只接受指定的官方 ARM64 文件，适配前后均检查 SHA-256。工具审批和沙箱配置保持原样。依赖 Linux bubblewrap 的受限模式仍可能因挂载隔离不可用而拒绝执行。
+- Codex 启动时自动查找鸿蒙系统根证书 `/etc/ssl/certs/cacert.pem` 和 `/system/etc/ssl/certs/cacert.pem`。若已设置 `CODEX_CA_CERTIFICATE`、`SSL_CERT_FILE` 或 `SSL_CERT_DIR`，继续使用原有配置。可通过 `codex doctor --network-only` 检查服务连通性。该检查不能证明账号认证或模型配额可用。
 - Claude Code 使用 Anthropic 发布的原生 Linux ARM64 程序。AGY 使用 Google 发布的 Linux ARM64 程序。两者使用从 GNU libc 2.44 源码独立构建的运行库，由启动器按进程加载。启动器关闭应用自更新，避免覆盖已适配的程序。
-- Claude 和 AGY 通过私有 [GNU Bash 5.3.20](https://github.com/HanversionOvO/HarmonyGet/releases/tag/shell-v5.3.20) 运行命令。该版本为非交互式工具编译，无需 ncurses。只在相应 CLI 进程内设置 SHELL 和 PATH，不替换系统终端。
+- Codex、Claude 和 AGY 通过私有 [GNU Bash 5.3.20](https://github.com/HanversionOvO/HarmonyGet/releases/tag/shell-v5.3.20) 运行命令。Codex 使用[修订版 r2](https://github.com/HanversionOvO/HarmonyGet/releases/tag/shell-v5.3.20-r2)，在读取系统登录配置前检查其可读性。该版本为非交互式工具编译，无需 ncurses。只在相应 CLI 进程内设置 SHELL 和 PATH，不替换系统终端。
 - AGY 的 Linux 用户命名空间请求会在 HarmonyOS 上触发 SIGSYS。安装时仅对已验证的 Google 1.6.4 归档在本地应用 [ARM64 兼容代码](./runtime/agy/deny-userns.S)，让不支持的用户命名空间创建直接返回 EPERM。修改前后均需匹配固定 SHA-256，拒绝套用到未知版本。默认保留工具确认，不自动启用完全访问。此移植版本由社区维护。
 - 测试设备为 HarmonyOS 7 ARM64。验证覆盖安装、版本查询和协议握手。登录、模型调用和所有工具操作仍需结合账号和设备环境验证。Codex 会报告缺少 Linux bubblewrap，依赖 Linux 沙箱的工具可能不可用。HarmonyGet 不自动关闭工具审批或放宽沙箱设置。
 - MKAgent 所需的 SDK、账号及模型服务分别管理。使用应用内自定义 CLI 路径时，指向 `~/.harmonyget/bin` 中的命令入口，以便使适配设置生效。
@@ -94,6 +96,6 @@ python3 scripts/probe.py
 
 `scripts/probe.py` 需先安装三款 CLI。它使用临时 HOME 和最小 PATH，不提供用户凭据，不发送模型提示。
 
-新版本在 `manifests/首字母/发布者/名称/版本/` 增加清单，核对厂商公布的摘要，运行 `python3 scripts/catalog.py` 重建索引。AGY 升级时须重新验证 ABI，使用 `runtime/agy/build.sh` 从汇编源码生成适配片段。新增安装类型还需更新 `catalog.go` 的允许列表、启动器与测试。发布前请在实机上通过协议握手。
+新版本在 `manifests/首字母/发布者/名称/版本/` 增加清单，核对厂商公布的摘要，运行 `python3 scripts/catalog.py` 重建索引。Codex 和 AGY 升级时须重新验证 ABI。AGY 使用 `runtime/agy/build.sh` 从汇编源码生成适配片段。新增安装类型还需更新 `catalog.go` 的允许列表、启动器与测试。发布前请在实机上通过协议握手。
 
 独立运行库的构建入口为 [runtime/build.sh](./runtime/build.sh)。GitHub Actions 使用 ARM64 Linux 构建，并同时提供修改后的完整源码及上游许可证。详见 [运行库说明](./runtime/README.md)。

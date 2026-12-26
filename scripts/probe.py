@@ -10,7 +10,7 @@ import time
 root = Path(os.environ.get("HARMONYGET_HOME", Path.home() / ".harmonyget"))
 cases = [
     ("codex", ["app-server"], dict(jsonrpc="2.0", id=1, method="initialize",
-      params=dict(clientInfo=dict(name="harmonyget", title="HarmonyGet", version="0.1.2")))),
+      params=dict(clientInfo=dict(name="harmonyget", title="HarmonyGet", version="0.1.3")))),
     ("agy", ["acp"], dict(jsonrpc="2.0", id=1, method="initialize",
       params=dict(protocolVersion=1, clientCapabilities={}))),
     ("claude", ["--input-format", "stream-json", "--output-format", "stream-json", "--verbose", "--print"],

@@ -40,7 +40,7 @@ func files(p Package) []string {
 		if p.Command == "codex" {
 			names = append(names, "codex-code-mode-host")
 		}
-		if p.Runtime == "hg-glibc" {
+		if p.needsBash() {
 			names = append(names, "shell/bash", "shell/BASH-COPYING", "shell/MUSL-COPYRIGHT")
 		}
 	}
@@ -113,13 +113,14 @@ func smoke(dir string, p Package) error {
 		return fmt.Errorf("%s 启动失败 %w %s", p.Command, err, out)
 	}
 	if p.PackageRevision >= 3 {
-		var verify *exec.Cmd
+		var checks []*exec.Cmd
 		if p.Command == "codex" {
-			verify = exec.CommandContext(ctx, filepath.Join(dir, "codex-code-mode-host"), "--listen", "stdio")
-		} else if p.Runtime == "hg-glibc" {
-			verify = exec.CommandContext(ctx, filepath.Join(dir, "shell/bash"), "--noprofile", "--norc", "-c", `test "$((6*7))" = 42`)
+			checks = append(checks, exec.CommandContext(ctx, filepath.Join(dir, "codex-code-mode-host"), "--listen", "stdio"))
 		}
-		if verify != nil {
+		if p.needsBash() {
+			checks = append(checks, exec.CommandContext(ctx, filepath.Join(dir, "shell/bash"), "--noprofile", "--norc", "-c", `test "$((6*7))" = 42`))
+		}
+		for _, verify := range checks {
 			verify.Dir = home
 			verify.Env = cmd.Env
 			if output, e := verify.CombinedOutput(); e != nil {
@@ -149,13 +150,18 @@ func stage(root, dir string, p Package) error {
 			return err
 		}
 	}
+	if p.Command == "codex" && p.PackageRevision >= 5 {
+		if err = adaptCodex(filepath.Join(dir, p.Command)); err != nil {
+			return err
+		}
+	}
 	for _, name := range wanted {
 		if err = sign(filepath.Join(dir, name)); err != nil {
 			return err
 		}
 	}
-	if p.Runtime == "hg-glibc" && p.PackageRevision >= 3 {
-		if err = addBash(root, dir); err != nil {
+	if p.needsBash() {
+		if err = addBash(root, dir, p); err != nil {
 			return err
 		}
 	}

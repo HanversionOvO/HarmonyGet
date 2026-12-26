@@ -8,8 +8,17 @@ import (
 const bashURL = "https://github.com/HanversionOvO/HarmonyGet/releases/download/shell-v5.3.20/hg-bash-5.3.20-arm64.tar.gz"
 const bashHash = "caae00fc907b3d309a8e19f4d4180bbfe9f608ed4f6492c40b2274ebe0aaa782"
 
-func addBash(root, dir string) error {
-	archive, err := cached(root, bashURL, bashHash)
+func (p Package) needsBash() bool {
+	return (p.Runtime == "hg-glibc" && p.PackageRevision >= 3) || (p.Command == "codex" && p.PackageRevision >= 5)
+}
+
+func addBash(root, dir string, p Package) error {
+	url, checksum := bashURL, bashHash
+	if p.Command == "codex" {
+		url = "https://github.com/HanversionOvO/HarmonyGet/releases/download/shell-v5.3.20-r2/hg-bash-5.3.20-r2-arm64.tar.gz"
+		checksum = "908497d5270789d9c517a41179035c0031c5d4eea8b25642838d1c42c2833026"
+	}
+	archive, err := cached(root, url, checksum)
 	if err != nil {
 		return err
 	}
@@ -67,7 +76,7 @@ case "${TMPDIR:-}" in
         if [ -w /tmp ]; then export TMPDIR=/tmp; fi ;;
 esac
 `
-	if p.Runtime == "hg-glibc" && p.PackageRevision >= 3 {
+	if p.needsBash() {
 		head += `export SHELL="$dir/shell/bash"
 export PATH="$dir/shell:${PATH:-/usr/bin:/bin}"
 `
@@ -78,7 +87,17 @@ export PATH="$dir/shell:${PATH:-/usr/bin:/bin}"
 	}
 	switch p.Command {
 	case "codex":
-		return head + `exec "$dir/codex" --disable daemon_auto_start --disable daemon_updates "$@"
+		// Codex uses Rustls and the Linux root-store discovery paths miss
+		// HarmonyOS's cacert.pem. Keep all user trust overrides intact.
+		return head + `if [ -z "${CODEX_CA_CERTIFICATE:-}" ] && [ -z "${SSL_CERT_FILE:-}" ] && [ -z "${SSL_CERT_DIR:-}" ]; then
+    for cert in /etc/ssl/certs/cacert.pem /system/etc/ssl/certs/cacert.pem; do
+        if [ -f "$cert" ] && [ -r "$cert" ] && [ -s "$cert" ]; then
+            export CODEX_CA_CERTIFICATE="$cert"
+            break
+        fi
+    done
+fi
+exec "$dir/codex" --disable daemon_auto_start --disable daemon_updates "$@"
 `
 	case "agy":
 		head += "export AGY_CLI_DISABLE_AUTO_UPDATE=1\n"
