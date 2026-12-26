@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Compass.Nova",
+  "PackageVersion": "1.1.71",
+  "PackageRevision": 1,
+  "PackageName": "Nova",
+  "Publisher": "Compass",
+  "PackageUrl": "https://www.npmjs.com/package/@compass-ai/nova",
+  "License": "SEE LICENSE IN LICENSE",
+  "Command": "nova",
+  "Harness": "nova",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@compass-ai/nova/-/nova-1.1.71.tgz",
+  "InstallerSha256": "f69608b1cdfccb893a61785626fb228528f4bb5bc9d762d0dca845a96db2e676",
+  "RelativeFilePath": "dist/cli.js",
+  "Runtime": "node"
+}

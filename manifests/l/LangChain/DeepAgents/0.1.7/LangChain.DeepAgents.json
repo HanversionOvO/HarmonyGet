@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "LangChain.DeepAgents",
+  "PackageVersion": "0.1.7",
+  "PackageRevision": 1,
+  "PackageName": "DeepAgents",
+  "Publisher": "LangChain",
+  "PackageUrl": "https://www.npmjs.com/package/deepagents-acp",
+  "License": "MIT",
+  "Command": "deepagents-acp",
+  "Harness": "deepagents",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/deepagents-acp/-/deepagents-acp-0.1.7.tgz",
+  "InstallerSha256": "965fa386b436f428127aca21fa1fce4327fe480168f6b9481bfc2bfd7eec3400",
+  "RelativeFilePath": "dist/cli.js",
+  "Runtime": "node"
+}

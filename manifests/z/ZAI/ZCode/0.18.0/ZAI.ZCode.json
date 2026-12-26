@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "ZAI.ZCode",
+  "PackageVersion": "0.18.0",
+  "PackageRevision": 1,
+  "PackageName": "ZCode",
+  "Publisher": "ZAI",
+  "PackageUrl": "https://github.com/zai-org/ZCode",
+  "License": "See upstream license",
+  "Command": "zcode",
+  "Harness": "zcode",
+  "Notes": "仅取 ZCode 4.0.0 桌面归档中的跨平台 CLI 与服务商配置，使用私有 Node.js 和 ARM64 密钥环模块。",
+  "Architecture": "arm64",
+  "InstallerType": "zip",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/zai-org/ZCode/releases/download/v4.0.0/ZCode-4.0.0-mac-arm64.zip",
+  "InstallerSha256": "64fbb25bd002d2329ddd542b40b532c8f730d5490a45e9e698d1e007649164da",
+  "RelativeFilePath": "zcode.cjs",
+  "Runtime": "node"
+}

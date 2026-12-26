@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "MiniMax.Code",
+  "PackageVersion": "0.9.2",
+  "PackageRevision": 1,
+  "PackageName": "MiniMax Code",
+  "Publisher": "MiniMax",
+  "PackageUrl": "https://www.npmjs.com/package/@minimax-ai/code",
+  "License": "MIT",
+  "Command": "mcode",
+  "Harness": "minimax",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@minimax-ai/code/-/code-0.9.2.tgz",
+  "InstallerSha256": "b24d7dfbda32233cd0f0a65be82bd5ae1ed42bceb8e61832c817f441934dbd37",
+  "RelativeFilePath": "cli.js",
+  "Runtime": "node"
+}

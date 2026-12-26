@@ -9,7 +9,7 @@ for path in sorted((root / "manifests").rglob("*.json")):
     item = json.loads(path.read_text())
     name = item['PackageIdentifier']
     version = item['PackageVersion']
-    assert path == root / 'manifests' / name[0].lower() / Path(*name.split('.')) / version / (name + '.json')
+    assert path == root / 'manifests' / name[0].lower() / Path(*name.split('.')) / (version or 'pending') / (name + '.json')
     packages.append(item)
 out = json.dumps(dict(SchemaVersion=1, Packages=packages), indent=2, ensure_ascii=False) + '\n'
 if '--check' in sys.argv:

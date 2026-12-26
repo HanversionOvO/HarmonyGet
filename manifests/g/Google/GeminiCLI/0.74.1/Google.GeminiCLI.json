@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Google.GeminiCLI",
+  "PackageVersion": "0.74.1",
+  "PackageRevision": 1,
+  "PackageName": "Gemini CLI",
+  "Publisher": "Google",
+  "PackageUrl": "https://www.npmjs.com/package/@google/gemini-cli",
+  "License": "Apache-2.0",
+  "Command": "gemini",
+  "Harness": "gemini",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.74.1.tgz",
+  "InstallerSha256": "12d15ca4ec5e94022ef7a82ea18328beb3c785d3cdb5fc1c42504f84bf2ae412",
+  "RelativeFilePath": "bundle/gemini.js",
+  "Runtime": "node"
+}

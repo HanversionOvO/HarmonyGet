@@ -1,0 +1,22 @@
+[
+ {
+  "Path": "node_modules/@agentclientprotocol/sdk",
+  "URL": "https://registry.npmjs.org/@agentclientprotocol/sdk/-/sdk-0.20.0.tgz",
+  "SHA256": "32c7f520942c2175d3b3a1f718c7c8a28e4f0fd2190e7461f00850d116d6a7bf"
+ },
+ {
+  "Path": "node_modules/openai",
+  "URL": "https://registry.npmjs.org/openai/-/openai-6.49.0.tgz",
+  "SHA256": "e48de0f4c5dbecebdeb864233f5ea49be07cd3e0ff3bd3e1e6745dc5e168cced"
+ },
+ {
+  "Path": "node_modules/undici",
+  "URL": "https://registry.npmjs.org/undici/-/undici-6.29.2.tgz",
+  "SHA256": "34fa0efc6d579df3d7519bdcd17ada0d9f5dfe5f655b76481a2bd5c9e43e76fb"
+ },
+ {
+  "Path": "node_modules/zod",
+  "URL": "https://registry.npmjs.org/zod/-/zod-3.25.76.tgz",
+  "SHA256": "9e1f1a05f0dd0c1dab64ee91ceb9bf55cd44d35368c70edda80a2fdc70a88377"
+ }
+]

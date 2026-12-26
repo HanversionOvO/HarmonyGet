@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "AWS.KiroCLI",
+  "PackageVersion": "3.14.0",
+  "PackageRevision": 1,
+  "PackageName": "Kiro CLI",
+  "Publisher": "AWS",
+  "PackageUrl": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-aarch64-linux-musl.zip",
+  "License": "See upstream license",
+  "Command": "kiro-cli",
+  "Harness": "kiro",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "zip",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-aarch64-linux-musl.zip",
+  "InstallerSha256": "0888cb091d73c16e2a101c31190a9d81ac2ee9003c7e5a467c7de42ef54a8d9e",
+  "RelativeFilePath": "kirocli/bin/kiro-cli",
+  "Runtime": "static"
+}

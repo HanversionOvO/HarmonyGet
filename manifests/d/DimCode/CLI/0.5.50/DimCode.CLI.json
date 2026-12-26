@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "DimCode.CLI",
+  "PackageVersion": "0.5.50",
+  "PackageRevision": 1,
+  "PackageName": "DimCode",
+  "Publisher": "DimCode",
+  "PackageUrl": "https://www.npmjs.com/package/dimcode",
+  "License": "See upstream license",
+  "Command": "dimcode",
+  "Harness": "dimcode",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/dimcode-linux-arm64/-/dimcode-linux-arm64-0.5.50.tgz",
+  "InstallerSha256": "878b7f9ff92e9c8598e3a8484c94e7a32c45b281b15e16b1848106636ba4afc3",
+  "RelativeFilePath": "package/bin/dimcode",
+  "Runtime": "interp"
+}

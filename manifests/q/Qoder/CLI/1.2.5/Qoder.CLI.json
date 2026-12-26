@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Qoder.CLI",
+  "PackageVersion": "1.2.5",
+  "PackageRevision": 1,
+  "PackageName": "Qoder CLI",
+  "Publisher": "Qoder",
+  "PackageUrl": "https://www.npmjs.com/package/@qoder-ai/qodercli",
+  "License": "See upstream license",
+  "Command": "qodercli",
+  "Harness": "qoder",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@qoder-ai/qodercli/-/qodercli-1.2.5.tgz",
+  "InstallerSha256": "4a67da7fea1974fa68b505aebb7dbcf648f4f65163de3d13755160d54f45cff0",
+  "RelativeFilePath": "bundle/qodercli.js",
+  "Runtime": "node"
+}

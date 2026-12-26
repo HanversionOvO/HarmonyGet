@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Meta.Muse",
+  "PackageVersion": "1.5.5",
+  "PackageRevision": 1,
+  "PackageName": "Muse Code",
+  "Publisher": "Meta",
+  "PackageUrl": "https://lookaside.facebook.com/lookaside/muse/download/",
+  "License": "See upstream license",
+  "Command": "muse",
+  "Harness": "muse",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "file",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.5-R11585.1&file=muse-aarch64-linux",
+  "InstallerSha256": "ca1f71034563d1542d8a0d3a78cf1f2ecc1aa9342fa2976de66de3f04e102a13",
+  "RelativeFilePath": "muse",
+  "Runtime": "static"
+}

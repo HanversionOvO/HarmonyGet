@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Poolside.CLI",
+  "PackageVersion": "1.0.16",
+  "PackageRevision": 1,
+  "PackageName": "Poolside",
+  "Publisher": "Poolside",
+  "PackageUrl": "https://downloads.poolside.ai/pool/v1.0.16/pool-linux-arm64.tar.gz",
+  "License": "See upstream license",
+  "Command": "pool",
+  "Harness": "poolside",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://downloads.poolside.ai/pool/v1.0.16/pool-linux-arm64.tar.gz",
+  "InstallerSha256": "466343b66b03ee4e66476fcc69be1eb5bf8e9155a4ab73e0e72a232d1f8d2a12",
+  "RelativeFilePath": "pool-linux-arm64",
+  "Runtime": "static"
+}

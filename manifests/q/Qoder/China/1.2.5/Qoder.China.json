@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Qoder.China",
+  "PackageVersion": "1.2.5",
+  "PackageRevision": 1,
+  "PackageName": "Qoder CN",
+  "Publisher": "Qoder",
+  "PackageUrl": "https://www.npmjs.com/package/@qodercn-ai/qoderclicn",
+  "License": "See upstream license",
+  "Command": "qoderclicn",
+  "Harness": "qoder-cn",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@qodercn-ai/qoderclicn/-/qoderclicn-1.2.5.tgz",
+  "InstallerSha256": "d7eb0cc78d1107d15df8d01fac641305b7874d69cb4b0c226e9784f78f9085cb",
+  "RelativeFilePath": "bundle/qoderclicn.js",
+  "Runtime": "node"
+}

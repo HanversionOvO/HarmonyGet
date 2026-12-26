@@ -1,0 +1,682 @@
+[
+ {
+  "Path": "node_modules/@agentclientprotocol/sdk",
+  "URL": "https://registry.npmjs.org/@agentclientprotocol/sdk/-/sdk-1.3.0.tgz",
+  "SHA256": "0baf5b6be1842d00bf989c0211b7e44a15f88769d2fffd5036397ba249becc9f"
+ },
+ {
+  "Path": "node_modules/@img/colour",
+  "URL": "https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz",
+  "SHA256": "6c2df3ac33d4b8647191ad8942a579e6004be00c25846677eab85f04702d85b1"
+ },
+ {
+  "Path": "node_modules/@img/sharp-libvips-linux-arm64",
+  "URL": "https://registry.npmjs.org/@img/sharp-libvips-linux-arm64/-/sharp-libvips-linux-arm64-1.2.4.tgz",
+  "SHA256": "bbbac2ec3c5e3ba8e8051d92a23887ae40ca30ed37555da5ffe356e58781a56d"
+ },
+ {
+  "Path": "node_modules/@img/sharp-linux-arm64",
+  "URL": "https://registry.npmjs.org/@img/sharp-linux-arm64/-/sharp-linux-arm64-0.34.5.tgz",
+  "SHA256": "a1b6abb82159f8e9700f337ea9fc977892ddf41fbcbcfe168ae047a5cddc70be"
+ },
+ {
+  "Path": "node_modules/@pinojs/redact",
+  "URL": "https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz",
+  "SHA256": "d66004def64efb6c13629b0740639344e0775fe537373674571711a2bb2fc704"
+ },
+ {
+  "Path": "node_modules/@vscode/ripgrep",
+  "URL": "https://registry.npmjs.org/@vscode/ripgrep/-/ripgrep-1.18.0.tgz",
+  "SHA256": "6d12c8978be61caa15721b226583b52d1a0397a3a1745296f7c7cfa387249069"
+ },
+ {
+  "Path": "node_modules/@vscode/ripgrep-linux-arm64",
+  "URL": "https://registry.npmjs.org/@vscode/ripgrep-linux-arm64/-/ripgrep-linux-arm64-1.18.0.tgz",
+  "SHA256": "2d65504a71ea421d1c457177ebefcbe0d2d3a1f60f9709b6337f1d933553064b"
+ },
+ {
+  "Path": "node_modules/@xmldom/xmldom",
+  "URL": "https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.9.12.tgz",
+  "SHA256": "08245e18c248b957b4c6e07f8549ad5f55ae11b7a8abd4c1113a0fd61ddc67ee"
+ },
+ {
+  "Path": "node_modules/ansi-escapes",
+  "URL": "https://registry.npmjs.org/ansi-escapes/-/ansi-escapes-7.3.0.tgz",
+  "SHA256": "2ad74507b957f699c8f9717115104b294d9d6d9544c23aeda2d94977c0c61ce5"
+ },
+ {
+  "Path": "node_modules/ansi-regex",
+  "URL": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.6.0.tgz",
+  "SHA256": "dfb386fd02161f963368be90e9c6616277a66442ce186dd8b953799a91d30c3b"
+ },
+ {
+  "Path": "node_modules/ansi-styles",
+  "URL": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz",
+  "SHA256": "e939cf5138d7a5d4e34100acd0153577b2953305931157a1cfe9faa56383911b"
+ },
+ {
+  "Path": "node_modules/app-path",
+  "URL": "https://registry.npmjs.org/app-path/-/app-path-4.0.0.tgz",
+  "SHA256": "16c61f90acad47c07099383e070e63ef388db5f66b520420d27194c912776248"
+ },
+ {
+  "Path": "node_modules/atomic-sleep",
+  "URL": "https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz",
+  "SHA256": "44749ee4b82d2b5fa66323af77c5b836c08368667015a9c8a966033801a56964"
+ },
+ {
+  "Path": "node_modules/auto-bind",
+  "URL": "https://registry.npmjs.org/auto-bind/-/auto-bind-5.0.1.tgz",
+  "SHA256": "c4a17e014b84b048cd36b560de8d5483d07897abe16261002cc3cfd8a2f7895a"
+ },
+ {
+  "Path": "node_modules/aws4fetch",
+  "URL": "https://registry.npmjs.org/aws4fetch/-/aws4fetch-1.0.20.tgz",
+  "SHA256": "35d828a52d5f1f18fa069632ce6bb47f797aeac22c543a813511d0afc73dadff"
+ },
+ {
+  "Path": "node_modules/base64-js",
+  "URL": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+  "SHA256": "b1b7a945b52685269083425216d6597e33d97bf21699d656e92fdb3eb5210a85"
+ },
+ {
+  "Path": "node_modules/chalk",
+  "URL": "https://registry.npmjs.org/chalk/-/chalk-5.6.2.tgz",
+  "SHA256": "94957715a483aa3b9db60c8f22d5498227d8025c407f982eef81e34f37574ffd"
+ },
+ {
+  "Path": "node_modules/cli-boxes",
+  "URL": "https://registry.npmjs.org/cli-boxes/-/cli-boxes-3.0.0.tgz",
+  "SHA256": "6620935f35628b5d20a1b3270345928da11b02a72d37bbb0b1a09474f97b4f39"
+ },
+ {
+  "Path": "node_modules/cli-cursor",
+  "URL": "https://registry.npmjs.org/cli-cursor/-/cli-cursor-4.0.0.tgz",
+  "SHA256": "6bdc7452fc0b1bcbf4534ab5fb7e82295f95ffc89fd4ac0f9f286be158b930ab"
+ },
+ {
+  "Path": "node_modules/cli-spinners",
+  "URL": "https://registry.npmjs.org/cli-spinners/-/cli-spinners-2.9.2.tgz",
+  "SHA256": "46c24c4edebc7b1297c6e9bb92b2f53f0be5c59037bbe1a695ffc953da02b48c"
+ },
+ {
+  "Path": "node_modules/cli-truncate",
+  "URL": "https://registry.npmjs.org/cli-truncate/-/cli-truncate-4.0.0.tgz",
+  "SHA256": "293a3a03dc6474153fab3fd1c41ac74dddf73d2c162c94612f3f282bacf8be22"
+ },
+ {
+  "Path": "node_modules/cli-truncate/node_modules/is-fullwidth-code-point",
+  "URL": "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-4.0.0.tgz",
+  "SHA256": "9a8dab5a5ddb8a5a4c0c36fe30d467e3ef1f738dc1cd12fef773212ed7291cd6"
+ },
+ {
+  "Path": "node_modules/cli-truncate/node_modules/slice-ansi",
+  "URL": "https://registry.npmjs.org/slice-ansi/-/slice-ansi-5.0.0.tgz",
+  "SHA256": "e93d87cd0605897854895c62e009a53085319865dcfc4082f9cdc11cd7129f16"
+ },
+ {
+  "Path": "node_modules/cli-truncate/node_modules/string-width",
+  "URL": "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz",
+  "SHA256": "3e90901a98cadef6986fe2953e6d181f49730d81c7855776a6337fef93bbf1f3"
+ },
+ {
+  "Path": "node_modules/cliui",
+  "URL": "https://registry.npmjs.org/cliui/-/cliui-8.0.1.tgz",
+  "SHA256": "defad1e25e8a349ea9cdd1066abf5e1e762f7f909de72bdca67bb35f77468c8d"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/ansi-regex",
+  "URL": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz",
+  "SHA256": "0e0eadcdaada805db5d85b53ad5cdca0760b996ee199ec9658e7b34aa6c8e0d9"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/ansi-styles",
+  "URL": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz",
+  "SHA256": "2c539a46d85ab6033183997434d2d9a5ca2ceefc12b4db9022f564784cd7987f"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/emoji-regex",
+  "URL": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz",
+  "SHA256": "b5ccd9fbfb08098eefbeb6b6b4b40db6db3acf9243e327e039925aa8661cb107"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/is-fullwidth-code-point",
+  "URL": "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz",
+  "SHA256": "6f415dae5dc6070f1b42daee6165eab941a97101982305facc8bafdaf300bc4a"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/string-width",
+  "URL": "https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz",
+  "SHA256": "adbb4fb1b26e8069af99adff0079369c93f17cf887b91086691d671ddbd52934"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/strip-ansi",
+  "URL": "https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz",
+  "SHA256": "9bdb75d0bff49f156dd8c3bcb0e06b3fa96c3d88ddd4c342a4345866a40c08ca"
+ },
+ {
+  "Path": "node_modules/cliui/node_modules/wrap-ansi",
+  "URL": "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-7.0.0.tgz",
+  "SHA256": "0795b3510bd2e938f6a415396de3d4f58fd76ef1f8249a07196444eaf85ca42f"
+ },
+ {
+  "Path": "node_modules/code-excerpt",
+  "URL": "https://registry.npmjs.org/code-excerpt/-/code-excerpt-4.0.0.tgz",
+  "SHA256": "2011595623faf7c99a8e903a19fcb70833eec93a77c303c86d285f7a6f1b4104"
+ },
+ {
+  "Path": "node_modules/color-convert",
+  "URL": "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz",
+  "SHA256": "920fa43538c019a085dbbf04cb6f72cc337624e5f5217519f0e7b2ef784e7ce1"
+ },
+ {
+  "Path": "node_modules/color-name",
+  "URL": "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz",
+  "SHA256": "507b7c4461e8eb941355af9a59e9a7e02cd0e7c6176b48d1809766344f3f1708"
+ },
+ {
+  "Path": "node_modules/commander",
+  "URL": "https://registry.npmjs.org/commander/-/commander-12.1.0.tgz",
+  "SHA256": "56affc6ddafe486f94b428ae2823d059cf60d4dae2f33eaaf1b1ec4306f73173"
+ },
+ {
+  "Path": "node_modules/convert-to-spaces",
+  "URL": "https://registry.npmjs.org/convert-to-spaces/-/convert-to-spaces-2.0.1.tgz",
+  "SHA256": "88508d19638072cef0f28fd9da5679ace06187c61b9ed27541ac53515b0bfe40"
+ },
+ {
+  "Path": "node_modules/cross-spawn",
+  "URL": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz",
+  "SHA256": "0410553aef3843250cad63603c4d808217ac1ed9f16381879b8617696f64c101"
+ },
+ {
+  "Path": "node_modules/data-uri-to-buffer",
+  "URL": "https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-4.0.1.tgz",
+  "SHA256": "a5742b1b775d0b29fb562ff7e12f7ca19874e1c47322087b47a79230791642a1"
+ },
+ {
+  "Path": "node_modules/date-fns",
+  "URL": "https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz",
+  "SHA256": "eb106d1e9276213d6144b221c103e4abb7d92186734f7505f5a3860427b41a06"
+ },
+ {
+  "Path": "node_modules/detect-libc",
+  "URL": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+  "SHA256": "270dec0fc06cff86481da8af2dd8f18dee6b602790b14ef0e1c2c18d7da39427"
+ },
+ {
+  "Path": "node_modules/emoji-regex",
+  "URL": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz",
+  "SHA256": "9f40e54c0586f30882ece0ee0d22654394b89321e89cb55e8faf12ed8ccff981"
+ },
+ {
+  "Path": "node_modules/environment",
+  "URL": "https://registry.npmjs.org/environment/-/environment-1.1.0.tgz",
+  "SHA256": "b2cb0fde86f80d7d75f2435456505fd68b7912aa6918a2a9643b9b829576817f"
+ },
+ {
+  "Path": "node_modules/es-toolkit",
+  "URL": "https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.54.0.tgz",
+  "SHA256": "25af35b50a4aaebcc08c81477f239f4a1cbd9b305a641278289af7794f138602"
+ },
+ {
+  "Path": "node_modules/escalade",
+  "URL": "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz",
+  "SHA256": "ba2755afc0e6c6705326711fd218ebe107a527eccbd6485155fde98ed000bee7"
+ },
+ {
+  "Path": "node_modules/escape-string-regexp",
+  "URL": "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-2.0.0.tgz",
+  "SHA256": "75d8dbc1f697f51d8b0db4d480e8db4e825486531365c01d098279f3b4d33b16"
+ },
+ {
+  "Path": "node_modules/execa",
+  "URL": "https://registry.npmjs.org/execa/-/execa-5.1.1.tgz",
+  "SHA256": "6fdd821f7b8d62867017c9729c362de3992c607fb59bcf8c95d96bc9d0196cf3"
+ },
+ {
+  "Path": "node_modules/fetch-blob",
+  "URL": "https://registry.npmjs.org/fetch-blob/-/fetch-blob-3.2.0.tgz",
+  "SHA256": "4abf0d58a4977fce2240e08c280a2bc59f5363e9553a4f236cea6d74cce40c52"
+ },
+ {
+  "Path": "node_modules/formdata-polyfill",
+  "URL": "https://registry.npmjs.org/formdata-polyfill/-/formdata-polyfill-4.0.10.tgz",
+  "SHA256": "1ff73b4138ea33f0fd0f41b67910409a2c8eb1b71a4cf1a4f8ab738a6e8487e9"
+ },
+ {
+  "Path": "node_modules/get-caller-file",
+  "URL": "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz",
+  "SHA256": "7b13e1c81949ff4c1baae4ac4e34990492d5e8a86dab7e3b90027b1f5126935f"
+ },
+ {
+  "Path": "node_modules/get-east-asian-width",
+  "URL": "https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz",
+  "SHA256": "371c7b094731ec5848025a7139eb05facc23cf18bd56ed8f755364e4b90ebd35"
+ },
+ {
+  "Path": "node_modules/get-stream",
+  "URL": "https://registry.npmjs.org/get-stream/-/get-stream-6.0.1.tgz",
+  "SHA256": "932b374872f6626198963d6fba7f93164bd6b4f12aad4ebcd16b49717be51622"
+ },
+ {
+  "Path": "node_modules/human-signals",
+  "URL": "https://registry.npmjs.org/human-signals/-/human-signals-2.1.0.tgz",
+  "SHA256": "bef9e69fde224e067907418f9e01218fda00bdea4101c33b05b56046f42936b8"
+ },
+ {
+  "Path": "node_modules/indent-string",
+  "URL": "https://registry.npmjs.org/indent-string/-/indent-string-5.0.0.tgz",
+  "SHA256": "dd448adae5342e76483d69c4ff7451ebf0e1a16f10445abf45247c815e9bf7e6"
+ },
+ {
+  "Path": "node_modules/ink",
+  "URL": "https://registry.npmjs.org/@jrichman/ink/-/ink-7.0.0.tgz",
+  "SHA256": "a552dc248d42a6ede27a355dae62db9f9ad4c84914aeaf199c89c70a11466465"
+ },
+ {
+  "Path": "node_modules/ink-picture",
+  "URL": "https://registry.npmjs.org/ink-picture/-/ink-picture-1.3.5.tgz",
+  "SHA256": "865e11317d5d63dbf0a2e2c3ec3aabd2943bc678a2fba9bc6684f6eebac6c0cd"
+ },
+ {
+  "Path": "node_modules/ink-spinner",
+  "URL": "https://registry.npmjs.org/ink-spinner/-/ink-spinner-5.0.0.tgz",
+  "SHA256": "ec2d623b516cf3fe50584b6dc6d9c8b18cd4560a8be437fe70587d17dc8b70cf"
+ },
+ {
+  "Path": "node_modules/is-fullwidth-code-point",
+  "URL": "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-5.1.0.tgz",
+  "SHA256": "f1a651594c2860a0a007dba521bafb7cb42fc199110df57e4b3eb0d336d523c3"
+ },
+ {
+  "Path": "node_modules/is-in-ci",
+  "URL": "https://registry.npmjs.org/is-in-ci/-/is-in-ci-2.0.0.tgz",
+  "SHA256": "904b4793a4ccf3af5a7991f2771f1d72b933b651eb6bbaa39c24586f4d61115f"
+ },
+ {
+  "Path": "node_modules/is-interactive",
+  "URL": "https://registry.npmjs.org/is-interactive/-/is-interactive-2.0.0.tgz",
+  "SHA256": "3c3b25822ea4ea6ec5337ae23463f5f4638fdbae0c6d3934185300b1ed923af0"
+ },
+ {
+  "Path": "node_modules/is-stream",
+  "URL": "https://registry.npmjs.org/is-stream/-/is-stream-2.0.1.tgz",
+  "SHA256": "3501ff72a20b78f1a2170a4982d82d9a71d16b99a935bec9787f1c486d61b6d7"
+ },
+ {
+  "Path": "node_modules/is-unicode-supported",
+  "URL": "https://registry.npmjs.org/is-unicode-supported/-/is-unicode-supported-2.1.0.tgz",
+  "SHA256": "5926c0400ee62ff9cb7b4658e73217028aa6070799ddf5a14249e53e21fdd362"
+ },
+ {
+  "Path": "node_modules/isexe",
+  "URL": "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz",
+  "SHA256": "47cfe872e088e28c53b736fef305324b57cc1cfc9f72a9b0f769f92731cb8359"
+ },
+ {
+  "Path": "node_modules/iterm2-version",
+  "URL": "https://registry.npmjs.org/iterm2-version/-/iterm2-version-6.0.0.tgz",
+  "SHA256": "48ec2f09b4a76486b48c6359133fd136cd1b25675570019c28b2d39aeb090ec3"
+ },
+ {
+  "Path": "node_modules/kleur",
+  "URL": "https://registry.npmjs.org/kleur/-/kleur-3.0.3.tgz",
+  "SHA256": "04e23e13916f23f19f76a902e6cf707eb886e721d23f8dc72c3dd1b5d7673fee"
+ },
+ {
+  "Path": "node_modules/log-symbols",
+  "URL": "https://registry.npmjs.org/log-symbols/-/log-symbols-6.0.0.tgz",
+  "SHA256": "9051df28bc7ff8dd2ea109838448d2ae1e8813c585594392c65d1c4e195ca875"
+ },
+ {
+  "Path": "node_modules/log-symbols/node_modules/is-unicode-supported",
+  "URL": "https://registry.npmjs.org/is-unicode-supported/-/is-unicode-supported-1.3.0.tgz",
+  "SHA256": "3cd36095f00762b880a1385517b2e3f7491c2cbf8c9db82dd8846ddbaeeb89cf"
+ },
+ {
+  "Path": "node_modules/marked",
+  "URL": "https://registry.npmjs.org/marked/-/marked-17.0.6.tgz",
+  "SHA256": "d0ca499e365edfbdb6df8f769417bd7e9308d142f5e86e6ffe76918db6a399db"
+ },
+ {
+  "Path": "node_modules/merge-stream",
+  "URL": "https://registry.npmjs.org/merge-stream/-/merge-stream-2.0.0.tgz",
+  "SHA256": "24c3be9bb27065e67519a480da43b251c8a0de6def1de79c3c22e96dd597764e"
+ },
+ {
+  "Path": "node_modules/mimic-fn",
+  "URL": "https://registry.npmjs.org/mimic-fn/-/mimic-fn-2.1.0.tgz",
+  "SHA256": "ea705c261486c4ef2a8c936b159c86ad1d7451d7afc7b7f97cc2d1805c0466bf"
+ },
+ {
+  "Path": "node_modules/mimic-function",
+  "URL": "https://registry.npmjs.org/mimic-function/-/mimic-function-5.0.1.tgz",
+  "SHA256": "6cc0001f0fda816530db192ca9438ecaa892f7a4b579e4595a1dc8ab3bb0ac65"
+ },
+ {
+  "Path": "node_modules/mnemonist",
+  "URL": "https://registry.npmjs.org/mnemonist/-/mnemonist-0.40.8.tgz",
+  "SHA256": "511babd25fa497103971ce0d50f41a9e32ee3ec626da764a7ec578121492df41"
+ },
+ {
+  "Path": "node_modules/nanoid",
+  "URL": "https://registry.npmjs.org/nanoid/-/nanoid-5.1.16.tgz",
+  "SHA256": "d3fd9cbdc9e6c8f9617a92e6b06a308c56a62c744f748e393d10203866c1b3f8"
+ },
+ {
+  "Path": "node_modules/node-domexception",
+  "URL": "https://registry.npmjs.org/node-domexception/-/node-domexception-1.0.0.tgz",
+  "SHA256": "eba234134890897807b85c2bc67cd32d0242eb9be1d1c62513797fdaab60c971"
+ },
+ {
+  "Path": "node_modules/node-fetch",
+  "URL": "https://registry.npmjs.org/node-fetch/-/node-fetch-3.3.2.tgz",
+  "SHA256": "615af90e363f8f276b4b54f8e6c163cf3686dce1d8867dd7e52cbed4d38d2dab"
+ },
+ {
+  "Path": "node_modules/npm-run-path",
+  "URL": "https://registry.npmjs.org/npm-run-path/-/npm-run-path-4.0.1.tgz",
+  "SHA256": "d2fc2934a397c337eacddb6f03e08255cd948bdd011fd473ef351cde4b8e1084"
+ },
+ {
+  "Path": "node_modules/obliterator",
+  "URL": "https://registry.npmjs.org/obliterator/-/obliterator-2.0.5.tgz",
+  "SHA256": "c69a2834ab9d1b151ddd3e26baa0133fb807e579fdc51ab5aaf88c489efcef57"
+ },
+ {
+  "Path": "node_modules/on-exit-leak-free",
+  "URL": "https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz",
+  "SHA256": "1ed10cfc6a8a8807b1c7b7eae520dbd15a104d5d0256202f8b08e1ec56cda1a8"
+ },
+ {
+  "Path": "node_modules/onetime",
+  "URL": "https://registry.npmjs.org/onetime/-/onetime-5.1.2.tgz",
+  "SHA256": "f059b2ea801cb7b253c4613f43d96cd56ae8dda56faa0999539aa1795725aacd"
+ },
+ {
+  "Path": "node_modules/ora",
+  "URL": "https://registry.npmjs.org/ora/-/ora-8.2.0.tgz",
+  "SHA256": "f44379841b8fff7fd77b173bfe47065ac458565b92a294b180da3312c236d12c"
+ },
+ {
+  "Path": "node_modules/ora/node_modules/cli-cursor",
+  "URL": "https://registry.npmjs.org/cli-cursor/-/cli-cursor-5.0.0.tgz",
+  "SHA256": "2576ff84cb30035603c4319a25f310427b11bcba9ca3b51e19d3837bc4488fd5"
+ },
+ {
+  "Path": "node_modules/ora/node_modules/onetime",
+  "URL": "https://registry.npmjs.org/onetime/-/onetime-7.0.0.tgz",
+  "SHA256": "e3356974342456a61d909af33b4da6bdba46cfb83f1ba8a039eeb1fba945cdc4"
+ },
+ {
+  "Path": "node_modules/ora/node_modules/restore-cursor",
+  "URL": "https://registry.npmjs.org/restore-cursor/-/restore-cursor-5.1.0.tgz",
+  "SHA256": "fae40995655da80643db6bcb512977240e68cad98054e4f9f3851844884b48fd"
+ },
+ {
+  "Path": "node_modules/ora/node_modules/signal-exit",
+  "URL": "https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz",
+  "SHA256": "9d3b58a811ecf6a641537387289274cd14f5bb912a27e4f1f2a74182bca8b795"
+ },
+ {
+  "Path": "node_modules/ora/node_modules/string-width",
+  "URL": "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz",
+  "SHA256": "3e90901a98cadef6986fe2953e6d181f49730d81c7855776a6337fef93bbf1f3"
+ },
+ {
+  "Path": "node_modules/patch-console",
+  "URL": "https://registry.npmjs.org/patch-console/-/patch-console-2.0.0.tgz",
+  "SHA256": "a16d8b3191e5e5d0967668e894c592c79e2f3e330786e36186684330ba3cb767"
+ },
+ {
+  "Path": "node_modules/path-key",
+  "URL": "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz",
+  "SHA256": "4b8999acb914830edcd3c5b8fec632b32c6bc759ac3edc86336f5a9e08ba7b92"
+ },
+ {
+  "Path": "node_modules/pino",
+  "URL": "https://registry.npmjs.org/pino/-/pino-10.4.0.tgz",
+  "SHA256": "f745d3dee0bddd39f11226335ee6dbbe3d49cc037168f2b31a8cdbe78f0e6216"
+ },
+ {
+  "Path": "node_modules/pino-abstract-transport",
+  "URL": "https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz",
+  "SHA256": "c02acefdad584490119ebd0ce2cdf29dead64971082a7ea74c28d92eef5a3c6a"
+ },
+ {
+  "Path": "node_modules/pino-roll",
+  "URL": "https://registry.npmjs.org/pino-roll/-/pino-roll-4.0.0.tgz",
+  "SHA256": "142ded544d63d5ace59b48e1f89b8e229db87779258da307707bb9d4b759f686"
+ },
+ {
+  "Path": "node_modules/pino-std-serializers",
+  "URL": "https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz",
+  "SHA256": "c8ee1578a9fd84a929924515d7572eaeb4a3944d38953eaf8eb3dbd165020763"
+ },
+ {
+  "Path": "node_modules/plist",
+  "URL": "https://registry.npmjs.org/plist/-/plist-3.1.1.tgz",
+  "SHA256": "fed125882692bb6f23d0c243e20b71ac5aa7eeee3596392e5634b5447346b9db"
+ },
+ {
+  "Path": "node_modules/process-warning",
+  "URL": "https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz",
+  "SHA256": "4d28948634e8d9bda20d268057490ce1d2b63807407974166bee8c11d8d7e04b"
+ },
+ {
+  "Path": "node_modules/prompts",
+  "URL": "https://registry.npmjs.org/prompts/-/prompts-2.4.2.tgz",
+  "SHA256": "09b9c62a3e6fdbc1c6621882e872e1ab91a648f7c08c9c945aab7baf07b839ba"
+ },
+ {
+  "Path": "node_modules/quick-format-unescaped",
+  "URL": "https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz",
+  "SHA256": "acba54ec5587ffddfb0811b693aad4844366772f01511291302d3380d431a485"
+ },
+ {
+  "Path": "node_modules/react",
+  "URL": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+  "SHA256": "56936913918dcf1f7a6fe58784e79df54b18200a88655ce809cf5e9c4ef871aa"
+ },
+ {
+  "Path": "node_modules/react-reconciler",
+  "URL": "https://registry.npmjs.org/react-reconciler/-/react-reconciler-0.32.0.tgz",
+  "SHA256": "85926fe4fb46a93933776e59f374799ff6911460688d5163edd2a1f048d18ed0"
+ },
+ {
+  "Path": "node_modules/real-require",
+  "URL": "https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz",
+  "SHA256": "7a12c339665133f4ae2a2f447dfe1521c9969ede6c80dd09e781f600a2da3763"
+ },
+ {
+  "Path": "node_modules/require-directory",
+  "URL": "https://registry.npmjs.org/require-directory/-/require-directory-2.1.1.tgz",
+  "SHA256": "703bee0844360383fe4a8792d4a5a562647426a053e7597a1d272ac554f386c8"
+ },
+ {
+  "Path": "node_modules/restore-cursor",
+  "URL": "https://registry.npmjs.org/restore-cursor/-/restore-cursor-4.0.0.tgz",
+  "SHA256": "d99ad65a7798d2ee0fa1c80d3c4b4502c11c75215180390c345dc385988af607"
+ },
+ {
+  "Path": "node_modules/safe-stable-stringify",
+  "URL": "https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz",
+  "SHA256": "acf5b4e0f8e5f0bfd9479eae41a6dd90e175d89eecd98fe1c834eab602073e91"
+ },
+ {
+  "Path": "node_modules/scheduler",
+  "URL": "https://registry.npmjs.org/scheduler/-/scheduler-0.26.0.tgz",
+  "SHA256": "1bbc5d3401d25b848a2a76d4f8f77d99cc95cdff6db054483a7d4067c279d72a"
+ },
+ {
+  "Path": "node_modules/semver",
+  "URL": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+  "SHA256": "c6584c324e8b1e5d0403c6c16ee2b25dd61567c13f0449a58820350c21cd71bf"
+ },
+ {
+  "Path": "node_modules/sharp",
+  "URL": "https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz",
+  "SHA256": "460712506f9df808cf25bc2ba15be828bfa9179bd31b6ca47a9db624980026c3"
+ },
+ {
+  "Path": "node_modules/shebang-command",
+  "URL": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz",
+  "SHA256": "9acba5bd18a51e9cdf5898380e4df63f803e1844def64ae1a46f88cff86d556e"
+ },
+ {
+  "Path": "node_modules/shebang-regex",
+  "URL": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz",
+  "SHA256": "fedbabaa6db26c6be0183f82777dfa852d59a62f8885de93bd32ebc28758958f"
+ },
+ {
+  "Path": "node_modules/signal-exit",
+  "URL": "https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz",
+  "SHA256": "439623fa6aab91600615ec757eaa137fcab40d3b35dda38df7444c15678f20a8"
+ },
+ {
+  "Path": "node_modules/sisteransi",
+  "URL": "https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz",
+  "SHA256": "9e4d29b24315611de5a1767ca1b09716f40bb04534836295fe36d80c643974b3"
+ },
+ {
+  "Path": "node_modules/sixel",
+  "URL": "https://registry.npmjs.org/sixel/-/sixel-0.16.0.tgz",
+  "SHA256": "72468354cad45856be7f8b435d7f903716d703179098e53262d3330886b669e9"
+ },
+ {
+  "Path": "node_modules/slice-ansi",
+  "URL": "https://registry.npmjs.org/slice-ansi/-/slice-ansi-7.1.2.tgz",
+  "SHA256": "44ad6f9f0132626f69d17325f2dbf0cbd3d6abfe3cf36d809b66318fbca58fba"
+ },
+ {
+  "Path": "node_modules/sonic-boom",
+  "URL": "https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz",
+  "SHA256": "bf128eca0c2a2ed9eb9f598a69eb374df08f3886dd9c506c5129935487166b87"
+ },
+ {
+  "Path": "node_modules/split2",
+  "URL": "https://registry.npmjs.org/split2/-/split2-4.2.0.tgz",
+  "SHA256": "e0061e7f042fc5ff6dcda8afb66619757d92ab1ff514a28a5904f2ebde27bf54"
+ },
+ {
+  "Path": "node_modules/stack-utils",
+  "URL": "https://registry.npmjs.org/stack-utils/-/stack-utils-2.0.6.tgz",
+  "SHA256": "eb32a851ab380ea094d472d804e8416cdf0a43c7b1243cd27422c8d011292eff"
+ },
+ {
+  "Path": "node_modules/stdin-discarder",
+  "URL": "https://registry.npmjs.org/stdin-discarder/-/stdin-discarder-0.2.2.tgz",
+  "SHA256": "44c2ec4ada7a3583733f10c6fc2b4d5e65573598ae7eff2daedf4a98b7cd2308"
+ },
+ {
+  "Path": "node_modules/string-width",
+  "URL": "https://registry.npmjs.org/string-width/-/string-width-8.2.1.tgz",
+  "SHA256": "e95498b1d53d0896288139477840c1f81510bfff2e4b6ba6633d4ff50daa35ec"
+ },
+ {
+  "Path": "node_modules/strip-ansi",
+  "URL": "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz",
+  "SHA256": "2fa01de86a5022ef32773abbc4e84a53a1c5d31f5a5cbf03ed2575f10408543f"
+ },
+ {
+  "Path": "node_modules/strip-final-newline",
+  "URL": "https://registry.npmjs.org/strip-final-newline/-/strip-final-newline-2.0.0.tgz",
+  "SHA256": "691ffb2c808d6f64d02565f0e8e1e1cd25eace1e32c065e93d6c1aa24e2b0075"
+ },
+ {
+  "Path": "node_modules/supports-color",
+  "URL": "https://registry.npmjs.org/supports-color/-/supports-color-10.2.2.tgz",
+  "SHA256": "adf493660d1efc7c69540b579f6c317070ba8e9f5d73d2b9067127ad3fe346b7"
+ },
+ {
+  "Path": "node_modules/terminal-query",
+  "URL": "https://registry.npmjs.org/terminal-query/-/terminal-query-0.1.1.tgz",
+  "SHA256": "a5bee6693a8ca569130a66bd878fc0571447cd01243119e830749ade1277b9da"
+ },
+ {
+  "Path": "node_modules/thread-stream",
+  "URL": "https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz",
+  "SHA256": "a61f2b53f274953d607f23fbde2863e0348aa8a25c527492320387ae5fc6f61d"
+ },
+ {
+  "Path": "node_modules/type-fest",
+  "URL": "https://registry.npmjs.org/type-fest/-/type-fest-4.41.0.tgz",
+  "SHA256": "7de169e0a6ddc9193052f165cc7e75848eb739c97e358578e93bf7f7fc478932"
+ },
+ {
+  "Path": "node_modules/web-streams-polyfill",
+  "URL": "https://registry.npmjs.org/web-streams-polyfill/-/web-streams-polyfill-3.3.3.tgz",
+  "SHA256": "1ee138d3dc0263ead35c40604da75d7d56c4fa0ef32dc2e3a7fbac10480ebb54"
+ },
+ {
+  "Path": "node_modules/which",
+  "URL": "https://registry.npmjs.org/which/-/which-2.0.2.tgz",
+  "SHA256": "a13adf5fddeb769655edce551e81fbb11904b9c9be76d95e41da8c4c499d4edc"
+ },
+ {
+  "Path": "node_modules/wrap-ansi",
+  "URL": "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz",
+  "SHA256": "0a42a5c5cee0936544691a75aa7aef11620971c961988473f99b5a6540f78e7e"
+ },
+ {
+  "Path": "node_modules/wrap-ansi/node_modules/string-width",
+  "URL": "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz",
+  "SHA256": "3e90901a98cadef6986fe2953e6d181f49730d81c7855776a6337fef93bbf1f3"
+ },
+ {
+  "Path": "node_modules/ws",
+  "URL": "https://registry.npmjs.org/ws/-/ws-8.23.4.tgz",
+  "SHA256": "59990f8b4b3109a7ad3ce00796bf5bfc59a87e2897e9d104b799e0517339ac76"
+ },
+ {
+  "Path": "node_modules/xmlbuilder",
+  "URL": "https://registry.npmjs.org/xmlbuilder/-/xmlbuilder-15.1.1.tgz",
+  "SHA256": "e5c4050542f91b36307452ba5d254dd9f620e7ee3524236972fa8b13d499e19e"
+ },
+ {
+  "Path": "node_modules/y18n",
+  "URL": "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz",
+  "SHA256": "d43743bad3a7cb3af5d3b6bf70fd32fe3923ea86e4148109c6dd0126deada769"
+ },
+ {
+  "Path": "node_modules/yargs",
+  "URL": "https://registry.npmjs.org/yargs/-/yargs-17.7.3.tgz",
+  "SHA256": "76ac30834674f0d8da9c7bfedb175f6ada260420e6475edfdcc551c601f8717e"
+ },
+ {
+  "Path": "node_modules/yargs-parser",
+  "URL": "https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz",
+  "SHA256": "342b7d527d4a72265b64f27711517349c3c05ee302ab3b8c7452f0bfbe709151"
+ },
+ {
+  "Path": "node_modules/yargs/node_modules/ansi-regex",
+  "URL": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz",
+  "SHA256": "0e0eadcdaada805db5d85b53ad5cdca0760b996ee199ec9658e7b34aa6c8e0d9"
+ },
+ {
+  "Path": "node_modules/yargs/node_modules/emoji-regex",
+  "URL": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz",
+  "SHA256": "b5ccd9fbfb08098eefbeb6b6b4b40db6db3acf9243e327e039925aa8661cb107"
+ },
+ {
+  "Path": "node_modules/yargs/node_modules/is-fullwidth-code-point",
+  "URL": "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz",
+  "SHA256": "6f415dae5dc6070f1b42daee6165eab941a97101982305facc8bafdaf300bc4a"
+ },
+ {
+  "Path": "node_modules/yargs/node_modules/string-width",
+  "URL": "https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz",
+  "SHA256": "adbb4fb1b26e8069af99adff0079369c93f17cf887b91086691d671ddbd52934"
+ },
+ {
+  "Path": "node_modules/yargs/node_modules/strip-ansi",
+  "URL": "https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz",
+  "SHA256": "9bdb75d0bff49f156dd8c3bcb0e06b3fa96c3d88ddd4c342a4345866a40c08ca"
+ },
+ {
+  "Path": "node_modules/yoga-layout",
+  "URL": "https://registry.npmjs.org/yoga-layout/-/yoga-layout-3.2.1.tgz",
+  "SHA256": "48bc77618a736a752ba6a3f838862e547c38e0b22be9f5dc030ac4c4557e7fff"
+ }
+]

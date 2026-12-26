@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Cognition.Devin",
+  "PackageVersion": "3000.18.2",
+  "PackageRevision": 1,
+  "PackageName": "Devin",
+  "Publisher": "Cognition",
+  "PackageUrl": "https://static.devin.ai/cli/3000.18.2/devin-3000.18.2-aarch64-unknown-linux.tar.gz",
+  "License": "See upstream license",
+  "Command": "devin",
+  "Harness": "devin",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://static.devin.ai/cli/3000.18.2/devin-3000.18.2-aarch64-unknown-linux.tar.gz",
+  "InstallerSha256": "e882c8fec54338cbb93cbe1c56e3d6c107c7c620d07f3f983ba7d3dc2990c2eb",
+  "RelativeFilePath": "bin/devin",
+  "Runtime": "static"
+}

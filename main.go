@@ -10,8 +10,8 @@ import (
 	"text/tabwriter"
 )
 
-const version = "0.1.3"
-const usage = `HarmonyGet 0.1.3  ·  HarmonyOS PC arm64
+const version = "0.1.4"
+const usage = `HarmonyGet 0.1.4  ·  HarmonyOS PC arm64
 
   harmonyget shellenv [sh|bash|zsh|fish]   输出当前 Shell 的环境设置
   harmonyget search [关键词]                 查找软件包
@@ -88,10 +88,18 @@ type row struct {
 	Command string `json:"command"`
 	Harness string `json:"harness"`
 	Status  string `json:"status"`
+	Note    string `json:"note,omitempty"`
 }
 
 func result(p Package, state string) row {
-	return row{p.PackageIdentifier, p.tag(), p.Command, p.Harness, state}
+	if !p.available() {
+		state = "unavailable"
+	}
+	r := row{p.PackageIdentifier, p.tag(), p.Command, p.Harness, state, ""}
+	if !p.available() {
+		r.Note = p.Notes
+	}
+	return r
 }
 func display(rows []row, asJSON bool) error {
 	if asJSON {
@@ -171,7 +179,7 @@ func run(o options) error {
 	}
 	if o.action == "list" || o.all || (o.action == "upgrade" && o.key == "") {
 		for _, p := range c.newest() {
-			if o.key != "" && !p.matches(o.key) {
+			if !p.available() || o.key != "" && !p.matches(o.key) {
 				continue
 			}
 			dir, r, e := installed(root, p)

@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "IBM.Bob",
+  "PackageVersion": "2.2.0",
+  "PackageRevision": 1,
+  "PackageName": "Bob",
+  "Publisher": "IBM",
+  "PackageUrl": "https://www.npmjs.com/package/@ibm/bob",
+  "License": "See license in license.txt",
+  "Command": "bob",
+  "Harness": "bob",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@ibm/bob/-/bob-2.2.0.tgz",
+  "InstallerSha256": "b56573d7b4eda940d32ddc066c0fbf24825eb04e211193cf2c2be9d54f40e60e",
+  "RelativeFilePath": "dist/bob.js",
+  "Runtime": "node"
+}

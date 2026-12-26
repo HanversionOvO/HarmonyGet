@@ -82,6 +82,9 @@ func installed(root string, p Package) (string, receipt, error) {
 	return dir, r, nil
 }
 func verify(dir string, r receipt) error {
+	if r.Package.portable() {
+		return verifyPortable(dir, r)
+	}
 	for _, name := range files(r.Package) {
 		sum, err := digest(filepath.Join(dir, name))
 		if err != nil {
@@ -95,6 +98,9 @@ func verify(dir string, r receipt) error {
 }
 
 func smoke(dir string, p Package) error {
+	if p.Harness == "corust-agent" || p.Harness == "amp" || p.Harness == "glm" {
+		return smokeACP(dir)
+	}
 	home, err := os.MkdirTemp(dir, ".test-*")
 	if err != nil {
 		return err
@@ -134,6 +140,9 @@ func smoke(dir string, p Package) error {
 	return nil
 }
 func stage(root, dir string, p Package) error {
+	if p.portable() {
+		return preparePortable(root, dir, p)
+	}
 	file, err := cached(root, p.InstallerUrl, p.InstallerSha256)
 	if err != nil {
 		return err
@@ -234,6 +243,9 @@ func activate(root string, p Package, old string, prepare func(string, string, P
 	return nil
 }
 func manage(root, action string, p Package, force bool) (string, error) {
+	if !p.available() {
+		return "", errors.New(p.Notes)
+	}
 	dir, r, err := installed(root, p)
 	if err != nil {
 		return "", err

@@ -14,7 +14,7 @@ python3 - "$out/$asset" <<'PY'
 from pathlib import Path
 import sys,tarfile,gzip
 with open(sys.argv[1], "wb") as fp, gzip.GzipFile(filename='', mode='wb', fileobj=fp, mtime=0) as gz, tarfile.open(fileobj=gz, mode="w") as t:
-    for name in ["bin/harmonyget", "libexec/hg-sign", "licenses/Go.txt", "licenses/ohos-selfsign.txt"]:
+    for name in ["bin/harmonyget", "libexec/hg-sign", "licenses/Go.txt", "licenses/ohos-selfsign.txt", "licenses/brotli.txt", "licenses/xz.txt"]:
         p=Path("dist") / name
         entry=tarfile.TarInfo(name)
         entry.mode=0o644 if name.endswith(".txt") else 0o755

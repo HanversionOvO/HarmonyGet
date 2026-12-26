@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Kimchi.CLI",
+  "PackageVersion": "1.70.1",
+  "PackageRevision": 1,
+  "PackageName": "Kimchi",
+  "Publisher": "Kimchi",
+  "PackageUrl": "https://github.com/getkimchi/kimchi",
+  "License": "See upstream license",
+  "Command": "kimchi",
+  "Harness": "kimchi",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/getkimchi/kimchi/releases/download/v1.70.1/kimchi_linux_arm64.tar.gz",
+  "InstallerSha256": "bfc946530621bc800f5731cfbe56009db821fdbab52bf1166ddda429e6d7cafc",
+  "RelativeFilePath": "bin/kimchi",
+  "Runtime": "gnu"
+}

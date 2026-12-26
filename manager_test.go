@@ -277,6 +277,9 @@ func TestAgentCompanions(t *testing.T) {
 		t.Fatal(err)
 	}
 	for _, p := range c.newest() {
+		if p.portable() {
+			continue
+		}
 		names := strings.Join(files(p), ",")
 		if p.Command == "codex" {
 			if !strings.Contains(names, "codex-code-mode-host") || p.RelativeFilePath != "bin/codex" {
@@ -373,5 +376,55 @@ func TestCodexCompatibility(t *testing.T) {
 		if strings.Contains(command, arg) {
 			t.Fatal("launcher overrode tool policy", arg)
 		}
+	}
+}
+
+func TestHarnessInventory(t *testing.T) {
+	c, err := decode(embedded)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(c.newest()) != 50 {
+		t.Fatalf("unexpected harness count %d", len(c.newest()))
+	}
+	seen := map[string]bool{}
+	for _, p := range c.newest() {
+		if seen[p.Harness] || seen["cmd/"+p.Command] {
+			t.Fatal("duplicate", p.Harness)
+		}
+		seen[p.Harness] = true
+		seen["cmd/"+p.Command] = true
+		if !p.available() {
+			if result(p, "available").Status != "unavailable" || p.InstallerUrl != "" || p.Notes == "" {
+				t.Fatal(p.Harness)
+			}
+			continue
+		}
+		if p.portable() {
+			p.InstallerUrl = "https://invalid.example/changed"
+			if p.validate() == nil {
+				t.Fatal(p.Harness)
+			}
+		}
+	}
+}
+func TestUpgradeThreeEntrySource(t *testing.T) {
+	d := t.TempDir()
+	c, _ := decode(embedded)
+	var old catalog
+	old.SchemaVersion = 1
+	for _, p := range c.Packages {
+		if !p.portable() {
+			p.PackageRevision--
+			old.Packages = append(old.Packages, p)
+		}
+	}
+	data, _ := json.Marshal(old)
+	if e := os.WriteFile(filepath.Join(d, "catalog.json"), data, 0600); e != nil {
+		t.Fatal(e)
+	}
+	upgraded, e := source(d, false)
+	if e != nil || len(upgraded.newest()) != 50 {
+		t.Fatal(e)
 	}
 }

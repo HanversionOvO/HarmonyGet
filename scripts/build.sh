@@ -14,6 +14,10 @@ cp "$tmp/ohos-selfsign-3.1.1/LICENSE" "$out/licenses/ohos-selfsign.txt"
 license="$(go env GOROOT)/LICENSE"
 if [ ! -f "$license" ]; then license="$(go env GOROOT)/../LICENSE"; fi
 cp "$license" "$out/licenses/Go.txt"
+for dep in github.com/andybalholm/brotli github.com/ulikunitz/xz; do
+  module=$(go list -m -f '{{.Dir}}' "$dep")
+  cp "$module/LICENSE" "$out/licenses/${dep##*/}.txt"
+done
 export CGO_ENABLED=0
 opts=(-trimpath -ldflags='-s -w -buildid=' -buildvcs=false)
 tool="$tmp/ohos-selfsign-3.1.1/selfsign.go"

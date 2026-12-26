@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Dirac.CLI",
+  "PackageVersion": "0.6.9",
+  "PackageRevision": 1,
+  "PackageName": "Dirac",
+  "Publisher": "Dirac",
+  "PackageUrl": "https://www.npmjs.com/package/dirac-cli",
+  "License": "Apache-2.0",
+  "Command": "dirac",
+  "Harness": "dirac",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/dirac-cli/-/dirac-cli-0.6.9.tgz",
+  "InstallerSha256": "e57b36fb121980f2c5bb07a99964c1f25e7ef88162fefa365e8bad0a165c52f7",
+  "RelativeFilePath": "dist/cli.mjs",
+  "Runtime": "node"
+}

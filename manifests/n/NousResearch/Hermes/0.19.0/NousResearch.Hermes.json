@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "NousResearch.Hermes",
+  "PackageVersion": "0.19.0",
+  "PackageRevision": 1,
+  "PackageName": "Hermes Agent",
+  "Publisher": "NousResearch",
+  "PackageUrl": "https://hermes-agent.nousresearch.com/docs/",
+  "License": "See upstream license",
+  "Command": "hermes",
+  "Harness": "hermes",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "wheel",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://files.pythonhosted.org/packages/e5/30/c85be8290e9565dc3c7a9720e93f3e59e09b1b163487be4946c3aa848f80/hermes_agent-0.19.0-py3-none-any.whl",
+  "InstallerSha256": "bd0bac012aee38a60894781f4597dc29ee7bedb3448540249921f10d3bef327f",
+  "RelativeFilePath": "hermes-agent",
+  "Runtime": "python"
+}

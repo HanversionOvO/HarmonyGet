@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "FastAgent.ACP",
+  "PackageVersion": "0.10.66",
+  "PackageRevision": 1,
+  "PackageName": "fast-agent",
+  "Publisher": "FastAgent",
+  "PackageUrl": "https://pypi.org/project/fast-agent-acp/",
+  "License": "See upstream license",
+  "Command": "fast-agent-acp",
+  "Harness": "fast-agent",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "wheel",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://files.pythonhosted.org/packages/2a/86/5a2c652a569f0a6e416530582cbd44972a28b486cec9d7ba3f941d04e42f/fast_agent_acp-0.10.66-py3-none-any.whl",
+  "InstallerSha256": "03f775610decd92e64fea0cf6acbb04f3cc57141c60570fcd5af38a0d19d58f3",
+  "RelativeFilePath": "fast-agent-acp",
+  "Runtime": "python"
+}

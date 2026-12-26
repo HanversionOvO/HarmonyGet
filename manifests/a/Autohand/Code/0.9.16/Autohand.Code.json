@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Autohand.Code",
+  "PackageVersion": "0.9.16",
+  "PackageRevision": 1,
+  "PackageName": "Autohand Code",
+  "Publisher": "Autohand",
+  "PackageUrl": "https://github.com/autohandai/code-cli",
+  "License": "See upstream license",
+  "Command": "autohand",
+  "Harness": "autohand",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/autohandai/code-cli/releases/download/v0.9.16/autohand-linux-arm64.tar.gz",
+  "InstallerSha256": "4546040b6a7f1b7918e9bf87ece05a1fa1f8cf1ef75561e9cc7f7684ac782e7b",
+  "RelativeFilePath": "autohand",
+  "Runtime": "gnu"
+}

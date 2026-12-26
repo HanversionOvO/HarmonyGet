@@ -51,6 +51,9 @@ var versionRE = regexp.MustCompile(`^[0-9]{1,8}\.[0-9]{1,8}\.[0-9]{1,8}$`)
 var hashRE = regexp.MustCompile(`^[a-f0-9]{64}$`)
 
 func (p Package) validate() error {
+	if p.portable() {
+		return p.validatePortable()
+	}
 	allowed, ok := policies[p.PackageIdentifier]
 	// Keep legacy standalone receipts readable for upgrades and removals.
 	if p.PackageIdentifier == "OpenAI.Codex" && p.PackageRevision >= 3 {
@@ -74,7 +77,12 @@ func (p Package) validate() error {
 	return nil
 }
 
-func (p Package) tag() string { return fmt.Sprintf("%s-r%d", p.PackageVersion, p.PackageRevision) }
+func (p Package) tag() string {
+	if !p.available() {
+		return "-"
+	}
+	return fmt.Sprintf("%s-r%d", p.PackageVersion, p.PackageRevision)
+}
 func (p Package) newer(other Package) bool {
 	a, b := strings.Split(p.PackageVersion, "."), strings.Split(other.PackageVersion, ".")
 	for i := range a {
@@ -192,7 +200,35 @@ func source(root string, update bool) (catalog, error) {
 		} else if err != nil {
 			return catalog{}, err
 		}
-		return decode(b)
+		cached, err := decode(b)
+		if err != nil {
+			return cached, err
+		}
+		// A cached pre-upgrade catalog may only list three CLI packages.
+		// Merge missing entries and prefer the latest vetted revision.
+		for _, p := range reviewed {
+			found := false
+			for i, old := range cached.Packages {
+				if old.PackageIdentifier == p.PackageIdentifier && old.PackageVersion == p.PackageVersion {
+					found = true
+					if p.available() && p.newer(old) {
+						cached.Packages[i] = p
+					}
+					break
+				}
+			}
+			if !found {
+				cached.Packages = append(cached.Packages, p)
+			}
+		}
+		sort.Slice(cached.Packages, func(i, j int) bool {
+			a, b := cached.Packages[i], cached.Packages[j]
+			if a.PackageIdentifier == b.PackageIdentifier {
+				return a.newer(b)
+			}
+			return a.PackageIdentifier < b.PackageIdentifier
+		})
+		return cached, nil
 	}
 	var b bytes.Buffer
 	if err := download(catalogURL, &b, 4<<20); err != nil {

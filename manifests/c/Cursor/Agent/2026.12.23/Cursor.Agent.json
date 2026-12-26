@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Cursor.Agent",
+  "PackageVersion": "2026.12.23",
+  "PackageRevision": 1,
+  "PackageName": "Cursor",
+  "Publisher": "Cursor",
+  "PackageUrl": "https://downloads.cursor.com/lab/2026.12.23-045d656/linux/arm64/agent-cli-package.tar.gz",
+  "License": "See upstream license",
+  "Command": "cursor-agent",
+  "Harness": "cursor",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://downloads.cursor.com/lab/2026.12.23-045d656/linux/arm64/agent-cli-package.tar.gz",
+  "InstallerSha256": "9e4036633c7f34754a335156876a5bd257c97387e8f2de39277205ecbaaa004d",
+  "RelativeFilePath": "index.js",
+  "Runtime": "node"
+}

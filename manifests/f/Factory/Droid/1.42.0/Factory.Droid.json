@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Factory.Droid",
+  "PackageVersion": "1.42.0",
+  "PackageRevision": 1,
+  "PackageName": "Factory Droid",
+  "Publisher": "Factory",
+  "PackageUrl": "https://www.npmjs.com/package/droid",
+  "License": "UNLICENSED",
+  "Command": "droid",
+  "Harness": "droid",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@factory/cli-linux-arm64/-/cli-linux-arm64-1.42.0.tgz",
+  "InstallerSha256": "7eff0dead35dbe27f01e64f40f83ae2b2fa911c8b22cc1b522c774737e5f3cec",
+  "RelativeFilePath": "package/bin/droid",
+  "Runtime": "gnu"
+}

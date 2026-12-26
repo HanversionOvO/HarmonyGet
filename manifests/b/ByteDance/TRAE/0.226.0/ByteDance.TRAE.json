@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "ByteDance.TRAE",
+  "PackageVersion": "0.226.0",
+  "PackageRevision": 1,
+  "PackageName": "TRAE CLI",
+  "Publisher": "ByteDance",
+  "PackageUrl": "https://docs.trae.cn/cli_agent-client-protocol",
+  "License": "See upstream license",
+  "Command": "traecli",
+  "Harness": "trae",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae-cli/v2/releases/0.226.0/traex-linux-aarch64.tar.gz",
+  "InstallerSha256": "076a65a5828c49a08173d9af90a042b658d11550d684d43b6d665b34400c5275",
+  "RelativeFilePath": "traex",
+  "Runtime": "static"
+}

@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "DeepSeek.Harness",
+  "PackageVersion": "0.3.0-rc.5",
+  "PackageRevision": 1,
+  "PackageName": "DeepSeek Harness",
+  "Publisher": "DeepSeek",
+  "PackageUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh",
+  "License": "MIT",
+  "Command": "dsh",
+  "Harness": "deepseek",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.5.tgz",
+  "InstallerSha256": "ddae093cb441714092e8c32693771e16dbaafdf4a736d9c63be2389371b247d7",
+  "RelativeFilePath": "lib/bin.js",
+  "Runtime": "node"
+}

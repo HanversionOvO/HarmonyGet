@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Amp.ACP",
+  "PackageVersion": "0.14.0",
+  "PackageRevision": 1,
+  "PackageName": "Amp",
+  "Publisher": "Amp",
+  "PackageUrl": "https://github.com/tao12345666333/amp-acp",
+  "License": "See upstream license",
+  "Command": "amp-acp",
+  "Harness": "amp",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/tao12345666333/amp-acp/releases/download/v0.14.0/amp-acp-linux-aarch64.tar.gz",
+  "InstallerSha256": "2ba36221b8bf98dea44f84efa5e3ad5f533f288cad2c0db4d64adec4771fbc5c",
+  "RelativeFilePath": "amp-acp",
+  "Runtime": "gnu"
+}

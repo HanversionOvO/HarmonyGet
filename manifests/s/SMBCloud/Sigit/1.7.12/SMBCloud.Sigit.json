@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "SMBCloud.Sigit",
+  "PackageVersion": "1.7.12",
+  "PackageRevision": 1,
+  "PackageName": "siGit Code",
+  "Publisher": "SMBCloud",
+  "PackageUrl": "https://github.com/getsigit/sigit",
+  "License": "See upstream license",
+  "Command": "sigit",
+  "Harness": "sigit",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "file",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-linux-arm64",
+  "InstallerSha256": "9e213063353ec9d5f28a53c6cd9ce05e1713d5bab6515addfe5632fc51d94c09",
+  "RelativeFilePath": "sigit-linux-arm64",
+  "Runtime": "gnu"
+}

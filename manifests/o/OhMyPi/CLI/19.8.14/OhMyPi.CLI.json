@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "OhMyPi.CLI",
+  "PackageVersion": "19.8.14",
+  "PackageRevision": 1,
+  "PackageName": "OMP",
+  "Publisher": "OhMyPi",
+  "PackageUrl": "https://www.npmjs.com/package/@oh-my-pi/pi-coding-agent",
+  "License": "MIT",
+  "Command": "omp",
+  "Harness": "omp",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@oh-my-pi/pi-coding-agent/-/pi-coding-agent-19.8.14.tgz",
+  "InstallerSha256": "991b495e681e291a165a8f7d11c63b35a1f8516a2720b31789e3991392a904fa",
+  "RelativeFilePath": "dist/cli.js",
+  "Runtime": "bun"
+}

@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Corust.Agent",
+  "PackageVersion": "0.6.0",
+  "PackageRevision": 1,
+  "PackageName": "Corust Agent",
+  "Publisher": "Corust",
+  "PackageUrl": "https://github.com/Corust-ai/corust-agent-release",
+  "License": "See upstream license",
+  "Command": "corust-agent-acp",
+  "Harness": "corust-agent",
+  "Notes": "在鸿蒙 ARM64 上使用私有 QEMU 运行官方 Linux x64 ACP 程序，资源占用可能较高。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/rustingai/corust-agent-release/releases/download/v0.6.0/agent-linux-x64.tar.gz",
+  "InstallerSha256": "2a2e42572b317c83d38f3c373ef5f417e83b0ccabf2fb43ff2aa038ab9f73ba2",
+  "RelativeFilePath": "corust-agent-acp",
+  "Runtime": "qemu-x64"
+}

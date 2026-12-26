@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Huawei.DevEcoCode",
+  "PackageVersion": "0.3.1",
+  "PackageRevision": 1,
+  "PackageName": "DevEco Code",
+  "Publisher": "Huawei",
+  "PackageUrl": "https://www.npmjs.com/package/@deveco/deveco-code",
+  "License": "MIT",
+  "Command": "deveco",
+  "Harness": "deveco",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@deveco/deveco-code-openharmony-arm64/-/deveco-code-openharmony-arm64-0.3.1.tgz",
+  "InstallerSha256": "5ebe7455cad0ed694e1931adb201a82350dcc6b996be7c6a918c311558b788cf",
+  "RelativeFilePath": "package/bin/deveco",
+  "Runtime": "ohos"
+}

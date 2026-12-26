@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Block.Goose",
+  "PackageVersion": "1.64.0",
+  "PackageRevision": 1,
+  "PackageName": "goose",
+  "Publisher": "Block",
+  "PackageUrl": "https://github.com/block/goose",
+  "License": "See upstream license",
+  "Command": "goose",
+  "Harness": "goose",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.bz2",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/block/goose/releases/download/v1.64.0/goose-aarch64-unknown-linux-musl.tar.bz2",
+  "InstallerSha256": "e5a8c242f3e6ebbdab3a9fc9e486d421995f737bff41b4f37fcf216a8276fd53",
+  "RelativeFilePath": "goose",
+  "Runtime": "static"
+}

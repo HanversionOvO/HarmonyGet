@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "JetBrains.Junie",
+  "PackageVersion": "26.12.2",
+  "PackageRevision": 1,
+  "PackageName": "Junie",
+  "Publisher": "JetBrains",
+  "PackageUrl": "https://github.com/JetBrains/junie-acp-release",
+  "License": "See upstream license",
+  "Command": "junie",
+  "Harness": "junie",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "zip",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/JetBrains/junie-acp-release/releases/download/4327.12/junie-release-4327.12-linux-aarch64.zip",
+  "InstallerSha256": "4bcd6f997f9415bdf88c0627e2ca01dae5e82f5274a80af0c085d786103ad508",
+  "RelativeFilePath": "junie-app/lib/runtime/bin/java",
+  "Runtime": "java"
+}

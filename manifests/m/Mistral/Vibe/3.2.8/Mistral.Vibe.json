@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Mistral.Vibe",
+  "PackageVersion": "3.2.8",
+  "PackageRevision": 1,
+  "PackageName": "Mistral Vibe",
+  "Publisher": "Mistral",
+  "PackageUrl": "https://github.com/mistralai/mistral-vibe",
+  "License": "See upstream license",
+  "Command": "vibe-acp",
+  "Harness": "mistral-vibe",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-aarch64-3.2.8.tar.gz",
+  "InstallerSha256": "e44903ab505c67b34d331745ad62225ab45750a707d03f064b9191c1c4b2b8e0",
+  "RelativeFilePath": "vibe-acp",
+  "Runtime": "python-dir"
+}

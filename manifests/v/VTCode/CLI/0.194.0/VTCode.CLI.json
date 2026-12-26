@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "VTCode.CLI",
+  "PackageVersion": "0.194.0",
+  "PackageRevision": 1,
+  "PackageName": "VT Code",
+  "Publisher": "VTCode",
+  "PackageUrl": "https://github.com/vinhnx/VTCode",
+  "License": "See upstream license",
+  "Command": "vtcode",
+  "Harness": "vtcode",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。启动前需要配置模型服务商。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/vinhnx/VTCode/releases/download/0.194.0/vtcode-0.194.0-aarch64-unknown-linux-gnu.tar.gz",
+  "InstallerSha256": "c798dd51f484555a77697417cd74d8a5a3b313429e76f663f3ec22aeb1196718",
+  "RelativeFilePath": "vtcode",
+  "Runtime": "gnu"
+}

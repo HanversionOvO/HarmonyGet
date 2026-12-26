@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Snowflake.Cortex",
+  "PackageVersion": "0.26.1226",
+  "PackageRevision": 1,
+  "PackageName": "Cortex Code",
+  "Publisher": "Snowflake",
+  "PackageUrl": "https://sfc-repo.snowflakecomputing.com/cortex-code-cli/a4643c4278/1.0.73%2B180523.e6179a031de9/coco-1.0.73%2B180523.e6179a031de9-linux-arm64.tar.gz",
+  "License": "See upstream license",
+  "Command": "cortex",
+  "Harness": "cortex-code",
+  "Notes": "从 Snowflake Linux ARM64 归档提取独立 Bun 入口，使用私有 Bun。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://sfc-repo.snowflakecomputing.com/cortex-code-cli/a4643c4278/1.0.73%2B180523.e6179a031de9/coco-1.0.73%2B180523.e6179a031de9-linux-arm64.tar.gz",
+  "InstallerSha256": "5bc82617793ab4143f16edd3a121ec201aaaa363461c3b13ff2e0d5a277b4ef7",
+  "RelativeFilePath": "coco-1.0.73+180523.e6179a031de9-linux-arm64/cortex",
+  "Runtime": "cortex"
+}

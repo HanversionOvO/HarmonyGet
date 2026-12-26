@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "ZAI.GLMAgent",
+  "PackageVersion": "1.21.1",
+  "PackageRevision": 1,
+  "PackageName": "GLM Agent",
+  "Publisher": "ZAI",
+  "PackageUrl": "https://www.npmjs.com/package/glm-acp-agent",
+  "License": "Apache-2.0",
+  "Command": "glm-acp-agent",
+  "Harness": "glm",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/glm-acp-agent/-/glm-acp-agent-1.21.1.tgz",
+  "InstallerSha256": "db4209977c00e1ead8f248b511122026ed4db5d40dd7de3e2c5d007dcd6c48dd",
+  "RelativeFilePath": "dist/index.js",
+  "Runtime": "node"
+}

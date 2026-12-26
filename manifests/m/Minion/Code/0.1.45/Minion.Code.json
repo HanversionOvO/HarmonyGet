@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Minion.Code",
+  "PackageVersion": "0.1.45",
+  "PackageRevision": 1,
+  "PackageName": "Minion Code",
+  "Publisher": "Minion",
+  "PackageUrl": "https://pypi.org/project/minion-code/",
+  "License": "See upstream license",
+  "Command": "minion-code",
+  "Harness": "minion",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "wheel",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://files.pythonhosted.org/packages/a8/bb/89ea492c921d11b7307a96d36bc5b7526380c4018b08d65f28416e27a386/minion_code-0.1.45-py3-none-any.whl",
+  "InstallerSha256": "38dcd66635d9bfe8df355d81542fc869f1d3a0a4886a648d9815602f36d63481",
+  "RelativeFilePath": "minion-code",
+  "Runtime": "python"
+}

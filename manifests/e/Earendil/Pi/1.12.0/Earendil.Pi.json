@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Earendil.Pi",
+  "PackageVersion": "1.12.0",
+  "PackageRevision": 1,
+  "PackageName": "Pi",
+  "Publisher": "Earendil",
+  "PackageUrl": "https://www.npmjs.com/package/@earendil-works/pi-coding-agent",
+  "License": "MIT",
+  "Command": "pi",
+  "Harness": "pi",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.12.0.tgz",
+  "InstallerSha256": "a5fc1fe385c0860780dac88ae5cd94282b099ec5da7ee397b11582de5713bf12",
+  "RelativeFilePath": "dist/bundle/cli.js",
+  "Runtime": "node"
+}

@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "xAI.Grok",
+  "PackageVersion": "1.0.120",
+  "PackageRevision": 1,
+  "PackageName": "Grok",
+  "Publisher": "xAI",
+  "PackageUrl": "https://www.npmjs.com/package/@xai-official/grok",
+  "License": "Apache-2.0",
+  "Command": "grok",
+  "Harness": "grok",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.br",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@xai-official/grok-linux-arm64/-/grok-linux-arm64-1.0.120.tgz",
+  "InstallerSha256": "1eead823a28af05fd9f81e5b4f194d8ba8ea2066921ece995bfc908ea34e0d82",
+  "RelativeFilePath": "package/bin/grok.br",
+  "Runtime": "gnu"
+}

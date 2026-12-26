@@ -32,8 +32,8 @@ func addBash(root, dir string, p Package) error {
 	return sign(filepath.Join(dir, "bash"))
 }
 
-const runtimeURL = "https://github.com/HanversionOvO/HarmonyGet/releases/download/runtime-v2.44.1/hg-runtime-2.44.1-arm64.tar.gz"
-const runtimeHash = "646289dd1bcafc99a2f700c0c4545c54f07fdb76c2f873efedc753bbd8b7d9be"
+const runtimeURL = "https://github.com/HanversionOvO/HarmonyGet/releases/download/runtime-v2.44.2/hg-runtime-2.44.2-arm64.tar.gz"
+const runtimeHash = "9e9337b2ef87b34473c37f226526c7181d47be078cffc6e7a103d99021ffaac7"
 
 var runtimeLibs = []string{"ld-linux-aarch64.so.1", "libc.so.6", "libdl.so.2", "libm.so.6", "libpthread.so.0", "libresolv.so.2", "librt.so.1"}
 

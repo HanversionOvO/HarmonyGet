@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Kilo.Code",
+  "PackageVersion": "7.8.32",
+  "PackageRevision": 1,
+  "PackageName": "Kilo Code",
+  "Publisher": "Kilo",
+  "PackageUrl": "https://github.com/Kilo-Org/kilocode",
+  "License": "See upstream license",
+  "Command": "kilo",
+  "Harness": "kilo",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.32/kilo-linux-arm64.tar.gz",
+  "InstallerSha256": "f24e3be855255aefd5c691100de6af35c7c5fae3fb16dfdb661ea1ff501c2cd9",
+  "RelativeFilePath": "kilo",
+  "Runtime": "interp"
+}

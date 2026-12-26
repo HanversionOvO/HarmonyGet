@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Anomaly.OpenCode",
+  "PackageVersion": "2.6.7",
+  "PackageRevision": 1,
+  "PackageName": "OpenCode",
+  "Publisher": "Anomaly",
+  "PackageUrl": "https://github.com/anomalyco/opencode",
+  "License": "See upstream license",
+  "Command": "opencode",
+  "Harness": "opencode",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-arm64.tar.gz",
+  "InstallerSha256": "0dfa90d9c80b232d017b6d14432306e47ed491eb9e99efdf2a8c2b4e261ee184",
+  "RelativeFilePath": "opencode",
+  "Runtime": "interp"
+}

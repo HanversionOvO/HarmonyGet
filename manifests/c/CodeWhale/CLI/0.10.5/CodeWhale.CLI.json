@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "CodeWhale.CLI",
+  "PackageVersion": "0.10.5",
+  "PackageRevision": 1,
+  "PackageName": "CodeWhale",
+  "Publisher": "CodeWhale",
+  "PackageUrl": "https://github.com/codewhale-hq/Codewhale",
+  "License": "See upstream license",
+  "Command": "codewhale",
+  "Harness": "codewhale",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "file",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-linux-arm64",
+  "InstallerSha256": "3b65f6dd57e415ce2b5afffde5e9deecbe5954f81fc99465d4b4992241717844",
+  "RelativeFilePath": "codewhale",
+  "Runtime": "static"
+}

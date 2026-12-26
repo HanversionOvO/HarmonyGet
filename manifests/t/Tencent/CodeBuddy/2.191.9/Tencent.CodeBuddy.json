@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Tencent.CodeBuddy",
+  "PackageVersion": "2.191.9",
+  "PackageRevision": 1,
+  "PackageName": "Codebuddy Code",
+  "Publisher": "Tencent",
+  "PackageUrl": "https://www.npmjs.com/package/@tencent-ai/codebuddy-code",
+  "License": "SEE LICENSE IN README.md",
+  "Command": "codebuddy",
+  "Harness": "codebuddy",
+  "Notes": "ARM64 适配版。使用私有 Node.js，无需全局 npm。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@tencent-ai/codebuddy-code/-/codebuddy-code-2.191.9.tgz",
+  "InstallerSha256": "9af5050688d0282d7fc0268a196a237c581ebb5500c50b2d9b7835280d195ded",
+  "RelativeFilePath": "bin/codebuddy",
+  "Runtime": "node"
+}

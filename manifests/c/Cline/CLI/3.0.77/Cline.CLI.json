@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "Cline.CLI",
+  "PackageVersion": "3.0.77",
+  "PackageRevision": 1,
+  "PackageName": "Cline",
+  "Publisher": "Cline",
+  "PackageUrl": "https://www.npmjs.com/package/cline",
+  "License": "See upstream license",
+  "Command": "cline",
+  "Harness": "cline",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@cline/cli-linux-arm64/-/cli-linux-arm64-3.0.77.tgz",
+  "InstallerSha256": "70e6827997453dcf71dcdc4c6e6ca2f60fc486ef41d5046a1b8f5e41f96ec604",
+  "RelativeFilePath": "package/bin/cline",
+  "Runtime": "gnu"
+}

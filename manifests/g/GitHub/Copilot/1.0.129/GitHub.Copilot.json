@@ -1,0 +1,19 @@
+{
+  "PackageIdentifier": "GitHub.Copilot",
+  "PackageVersion": "1.0.129",
+  "PackageRevision": 1,
+  "PackageName": "GitHub Copilot",
+  "Publisher": "GitHub",
+  "PackageUrl": "https://www.npmjs.com/package/@github/copilot",
+  "License": "SEE LICENSE IN LICENSE.md",
+  "Command": "copilot",
+  "Harness": "copilot",
+  "Notes": "ARM64 适配版。从上游获取并校验程序。",
+  "Architecture": "arm64",
+  "InstallerType": "tar.gz",
+  "NestedInstallerType": "portable",
+  "InstallerUrl": "https://registry.npmjs.org/@github/copilot-linux-arm64/-/copilot-linux-arm64-1.0.129.tgz",
+  "InstallerSha256": "1bc81a192e5f7088b878f95cd77d26c937cad449d034f970d8ee8a1ba36eb4a4",
+  "RelativeFilePath": "package/copilot",
+  "Runtime": "interp"
+}
