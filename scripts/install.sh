@@ -1,7 +1,9 @@
 #!/bin/sh
 # The released copy contains the exact SHA-256 of the accompanying archive.
 set -eu
-umask 077
+# The HarmonyOS shared home uses a mapped owner and the shared file group.
+# Preserve group access on newly created temporary directories.
+umask 007
 test "$(uname -m)" = aarch64 || { echo "需要 HarmonyOS PC ARM64" >&2; exit 1; }
 root=${HARMONYGET_HOME:-"$HOME/.harmonyget"}
 case "$root" in /*) ;; *) echo '请选择绝对路径' >&2; exit 1;; esac
