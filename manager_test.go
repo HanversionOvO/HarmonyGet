@@ -34,8 +34,8 @@ func TestCatalog(t *testing.T) {
 		if e != nil || p.Command != cmd {
 			t.Fatalf("%s: %v", alias, e)
 		}
-		s := launcher(p)
-		for _, v := range []string{"--dangerously", "--yolo", "--full-auto", "harmonybrew", "LD_LIBRARY_PATH="} {
+		s := launcher(p, "/tmp/test")
+		for _, v := range []string{"readlink", "--dangerously", "--yolo", "--full-auto", "harmonybrew", "LD_LIBRARY_PATH="} {
 			if strings.Contains(s, v) {
 				t.Errorf("unexpected %s", v)
 			}
@@ -245,5 +245,25 @@ func TestCLI(t *testing.T) {
 		if _, e := parse(args); e == nil {
 			t.Error("bad option accepted", args)
 		}
+	}
+}
+
+func TestLauncherWithoutDesktopTools(t *testing.T) {
+	p := sample(t)
+	dir := filepath.Join(t.TempDir(), "agent's $(false) folder")
+	if err := os.Mkdir(dir, 0700); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(filepath.Join(dir, p.Command), []byte("#!/bin/sh\necho -n \"$5\"\n"), 0755); err != nil {
+		t.Fatal(err)
+	}
+	run := filepath.Join(dir, "run")
+	if err := os.WriteFile(run, []byte(launcher(p, dir)), 0755); err != nil {
+		t.Fatal(err)
+	}
+	cmd := exec.Command(run, "argument with spaces")
+	cmd.Env = []string{"PATH=/nonexistent"}
+	if b, e := cmd.CombinedOutput(); e != nil || string(b) != "argument with spaces" {
+		t.Fatalf("launcher %q %v", b, e)
 	}
 }

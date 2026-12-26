@@ -1,7 +1,7 @@
 {
   "PackageIdentifier": "Anthropic.ClaudeCode",
   "PackageVersion": "2.1.358",
-  "PackageRevision": 1,
+  "PackageRevision": 2,
   "PackageName": "Claude Code",
   "Publisher": "Anthropic",
   "PackageUrl": "https://code.claude.com/docs/en/setup",

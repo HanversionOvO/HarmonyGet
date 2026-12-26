@@ -15,7 +15,7 @@ eval "$("$HOME/.harmonyget/bin/harmonyget" shellenv)"
 harmonyget search
 ```
 
-可先检查下载的脚本再执行。脚本会核对发行包的 SHA-256，在用户目录中安装客户端、签名工具和许可证。脚本不会改动 Shell 配置文件。
+可先检查下载的脚本再执行。脚本会核对发行包的 SHA-256，在用户目录中安装客户端、签名工具和许可证。脚本不会改动 Shell 配置文件。升级客户端时可重跑安装脚本，再执行 `harmonyget source update` 和 `harmonyget upgrade --all` 更新托管程序。版本目录采用绝对路径，移动整个安装目录后需要重新安装对应的包。
 
 ```sh
 harmonyget install codex
@@ -39,13 +39,13 @@ fish 使用 `$HOME/.harmonyget/bin/harmonyget shellenv fish | source`。自定�
 
 ## 首批软件包
 
-| 包 ID | 命令 | MKAgent Harness | 首版 | 实机验证 |
+| 包 ID | 命令 | MKAgent Harness | 版本 | 实机验证 |
 | --- | --- | --- | --- | --- |
-| `OpenAI.Codex` | `codex` | `codex` | 0.180.0-r1 | app-server 初始化 |
-| `Anthropic.ClaudeCode` | `claude` | `claude-code` | 2.1.358-r1 | stream-json 控制通道初始化 |
-| `Google.AntigravityCLI` | `agy` | `antigravity` | 1.6.4-r1 | ACP 初始化 |
+| `OpenAI.Codex` | `codex` | `codex` | 0.180.0-r2 | app-server 初始化 |
+| `Anthropic.ClaudeCode` | `claude` | `claude-code` | 2.1.358-r2 | stream-json 控制通道初始化 |
+| `Google.AntigravityCLI` | `agy` | `antigravity` | 1.6.4-r2 | ACP 初始化 |
 
-`r1` 表示 HarmonyGet 的适配修订号。三个程序都直接从各厂商发布的 ARM64 归档获取，在本机校验、提取和签名。仅分发适配器、清单、独立运行库和构建工具。上游软件遵守各自的许可和服务条款。
+`r2` 表示 HarmonyGet 的适配修订号。三个程序都直接从各厂商发布的 ARM64 归档获取，在本机校验、提取和签名。仅分发适配器、清单、独立运行库和构建工具。上游软件遵守各自的许可和服务条款。
 
 - Codex 使用 OpenAI 发布的静态 musl 程序。为适应鸿蒙共享目录对 Unix 套接字的限制，启动器关闭守护进程自动启动和后台更新。
 - Claude Code 使用 Anthropic 发布的原生 Linux ARM64 程序。AGY 使用 Google 发布的 Linux ARM64 程序。两者使用从 GNU libc 2.44 源码独立构建的运行库，由启动器按进程加载。启动器关闭应用自更新，避免覆盖已适配的程序。

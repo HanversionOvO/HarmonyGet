@@ -125,7 +125,7 @@ func stage(root, dir string, p Package) error {
 			return err
 		}
 	}
-	if err = os.WriteFile(filepath.Join(dir, "run"), []byte(launcher(p)), 0755); err != nil {
+	if err = os.WriteFile(filepath.Join(dir, "run"), []byte(launcher(p, dir)), 0755); err != nil {
 		return err
 	}
 	if err = smoke(dir, p); err != nil {

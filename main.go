@@ -10,8 +10,8 @@ import (
 	"text/tabwriter"
 )
 
-const version = "0.1.0"
-const usage = `HarmonyGet 0.1.0  ·  HarmonyOS PC arm64
+const version = "0.1.1"
+const usage = `HarmonyGet 0.1.1  ·  HarmonyOS PC arm64
 
   harmonyget shellenv [sh|bash|zsh|fish]   输出当前 Shell 的环境设置
   harmonyget search [关键词]                 查找软件包

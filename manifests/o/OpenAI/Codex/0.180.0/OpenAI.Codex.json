@@ -1,7 +1,7 @@
 {
   "PackageIdentifier": "OpenAI.Codex",
   "PackageVersion": "0.180.0",
-  "PackageRevision": 1,
+  "PackageRevision": 2,
   "PackageName": "Codex CLI",
   "Publisher": "OpenAI",
   "PackageUrl": "https://developers.openai.com/codex/cli/",

@@ -1,7 +1,7 @@
 {
   "PackageIdentifier": "Google.AntigravityCLI",
   "PackageVersion": "1.6.4",
-  "PackageRevision": 1,
+  "PackageRevision": 2,
   "PackageName": "Google Antigravity CLI",
   "Publisher": "Google",
   "PackageUrl": "https://antigravity.google/docs/cli",

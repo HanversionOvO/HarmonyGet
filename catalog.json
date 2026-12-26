@@ -4,7 +4,7 @@
     {
       "PackageIdentifier": "Anthropic.ClaudeCode",
       "PackageVersion": "2.1.358",
-      "PackageRevision": 1,
+      "PackageRevision": 2,
       "PackageName": "Claude Code",
       "Publisher": "Anthropic",
       "PackageUrl": "https://code.claude.com/docs/en/setup",
@@ -23,7 +23,7 @@
     {
       "PackageIdentifier": "Google.AntigravityCLI",
       "PackageVersion": "1.6.4",
-      "PackageRevision": 1,
+      "PackageRevision": 2,
       "PackageName": "Google Antigravity CLI",
       "Publisher": "Google",
       "PackageUrl": "https://antigravity.google/docs/cli",
@@ -42,7 +42,7 @@
     {
       "PackageIdentifier": "OpenAI.Codex",
       "PackageVersion": "0.180.0",
-      "PackageRevision": 1,
+      "PackageRevision": 2,
       "PackageName": "Codex CLI",
       "Publisher": "OpenAI",
       "PackageUrl": "https://developers.openai.com/codex/cli/",

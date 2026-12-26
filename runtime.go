@@ -36,11 +36,12 @@ func addRuntime(root, dir string) error {
 
 // These launchers only set process-local options. In particular there is
 // no host-wide LD_LIBRARY_PATH, shell init edit or automatic tool approval.
-func launcher(p Package) string {
+func launcher(p Package, dir string) string {
+	// NodeService can launch /bin/sh but lacks the desktop /usr/bin tools.
+	// A version directory has its final absolute name before activation.
 	head := `#!/bin/sh
 set -eu
-self=$(/usr/bin/readlink -f "$0")
-dir=${self%/*}
+dir=` + shellQuote(dir) + `
 # Shared storage can report a different owner for newly created files.
 # Respect app-private temp directories and use the OS temp area in a shell.
 case "${TMPDIR:-}" in

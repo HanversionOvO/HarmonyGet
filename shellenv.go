@@ -35,7 +35,9 @@ func shellenv(root, shell, path string) (string, error) {
 			paths = append(paths, part)
 		}
 	}
-	quote := func(s string) string { return "'" + strings.ReplaceAll(s, "'", "'\\''") + "'" }
+
 	return fmt.Sprintf("export HARMONYGET_HOME=%s\nexport HARMONYGET_PREFIX=\"$HARMONYGET_HOME\"\nexport PATH=%s\n",
-		quote(root), quote(strings.Join(paths, ":"))), nil
+		shellQuote(root), shellQuote(strings.Join(paths, ":"))), nil
 }
+
+func shellQuote(s string) string { return "'" + strings.ReplaceAll(s, "'", "'\\''") + "'" }
