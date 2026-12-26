@@ -8,7 +8,7 @@ test "$(uname -m)" = aarch64 || { echo "需要 HarmonyOS PC ARM64" >&2; exit 1; 
 root=${HARMONYGET_HOME:-"$HOME/.harmonyget"}
 case "$root" in /*) ;; *) echo '请选择绝对路径' >&2; exit 1;; esac
 case "$root" in /|*:* ) echo '无效的安装路径' >&2; exit 1;; esac
-version=0.1.1
+version=0.1.2
 digest=ARCHIVE_DIGEST
 test "${#digest}" -eq 64 || { echo '请使用 GitHub Release 中的 install.sh' >&2; exit 1; }
 mkdir -p "$root"

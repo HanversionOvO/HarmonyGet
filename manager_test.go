@@ -267,3 +267,32 @@ func TestLauncherWithoutDesktopTools(t *testing.T) {
 		t.Fatalf("launcher %q %v", b, e)
 	}
 }
+
+func TestAgentCompanions(t *testing.T) {
+	c, err := decode(embedded)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, p := range c.newest() {
+		names := strings.Join(files(p), ",")
+		if p.Command == "codex" {
+			if !strings.Contains(names, "codex-code-mode-host") || p.RelativeFilePath != "bin/codex" {
+				t.Fatal(names)
+			}
+		} else {
+			if !strings.Contains(names, "shell/bash") || !strings.Contains(launcher(p, "test"), "SHELL=") {
+				t.Fatal(names)
+			}
+		}
+	}
+	unknown := filepath.Join(t.TempDir(), "unknown")
+	if err := os.WriteFile(unknown, []byte("unknown"), 0600); err != nil {
+		t.Fatal(err)
+	}
+	if adaptAgy(unknown) == nil {
+		t.Fatal("unrecognized executable")
+	}
+	if b, _ := os.ReadFile(unknown); string(b) != "unknown" {
+		t.Fatal("modified unknown input")
+	}
+}

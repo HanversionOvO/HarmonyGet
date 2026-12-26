@@ -36,6 +36,14 @@ func lock(root string) (func(), error) {
 func alias(root string, p Package) string { return filepath.Join(root, "bin", p.Command) }
 func files(p Package) []string {
 	names := []string{"run", p.Command}
+	if p.PackageRevision >= 3 {
+		if p.Command == "codex" {
+			names = append(names, "codex-code-mode-host")
+		}
+		if p.Runtime == "hg-glibc" {
+			names = append(names, "shell/bash", "shell/BASH-COPYING", "shell/MUSL-COPYRIGHT")
+		}
+	}
 	if p.Runtime == "hg-glibc" {
 		for _, name := range runtimeLibs {
 			names = append(names, filepath.Join("lib", name))
@@ -104,6 +112,21 @@ func smoke(dir string, p Package) error {
 	if err != nil {
 		return fmt.Errorf("%s 启动失败 %w %s", p.Command, err, out)
 	}
+	if p.PackageRevision >= 3 {
+		var verify *exec.Cmd
+		if p.Command == "codex" {
+			verify = exec.CommandContext(ctx, filepath.Join(dir, "codex-code-mode-host"), "--listen", "stdio")
+		} else if p.Runtime == "hg-glibc" {
+			verify = exec.CommandContext(ctx, filepath.Join(dir, "shell/bash"), "--noprofile", "--norc", "-c", `test "$((6*7))" = 42`)
+		}
+		if verify != nil {
+			verify.Dir = home
+			verify.Env = cmd.Env
+			if output, e := verify.CombinedOutput(); e != nil {
+				return fmt.Errorf("配套程序无法启动 %w %s", e, output)
+			}
+		}
+	}
 	if !strings.Contains(string(out), p.PackageVersion) {
 		return fmt.Errorf("程序版本与清单不符 %q", out)
 	}
@@ -114,11 +137,27 @@ func stage(root, dir string, p Package) error {
 	if err != nil {
 		return err
 	}
-	if err = extract(file, dir, map[string]string{p.RelativeFilePath: p.Command}); err != nil {
+	wanted := map[string]string{p.RelativeFilePath: p.Command}
+	if p.Command == "codex" && p.PackageRevision >= 3 {
+		wanted["bin/codex-code-mode-host"] = "codex-code-mode-host"
+	}
+	if err = extract(file, dir, wanted); err != nil {
 		return err
 	}
-	if err = sign(filepath.Join(dir, p.Command)); err != nil {
-		return err
+	if p.Command == "agy" && p.PackageRevision >= 4 {
+		if err = adaptAgy(filepath.Join(dir, p.Command)); err != nil {
+			return err
+		}
+	}
+	for _, name := range wanted {
+		if err = sign(filepath.Join(dir, name)); err != nil {
+			return err
+		}
+	}
+	if p.Runtime == "hg-glibc" && p.PackageRevision >= 3 {
+		if err = addBash(root, dir); err != nil {
+			return err
+		}
 	}
 	if p.Runtime == "hg-glibc" {
 		if err = addRuntime(root, dir); err != nil {

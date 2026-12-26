@@ -5,6 +5,24 @@ import (
 	"path/filepath"
 )
 
+const bashURL = "https://github.com/HanversionOvO/HarmonyGet/releases/download/shell-v5.3.20/hg-bash-5.3.20-arm64.tar.gz"
+const bashHash = "caae00fc907b3d309a8e19f4d4180bbfe9f608ed4f6492c40b2274ebe0aaa782"
+
+func addBash(root, dir string) error {
+	archive, err := cached(root, bashURL, bashHash)
+	if err != nil {
+		return err
+	}
+	dir = filepath.Join(dir, "shell")
+	if err = os.Mkdir(dir, 0700); err != nil {
+		return err
+	}
+	if err = extract(archive, dir, map[string]string{"bash": "bash", "COPYING": "BASH-COPYING", "MUSL-COPYRIGHT": "MUSL-COPYRIGHT"}); err != nil {
+		return err
+	}
+	return sign(filepath.Join(dir, "bash"))
+}
+
 const runtimeURL = "https://github.com/HanversionOvO/HarmonyGet/releases/download/runtime-v2.44.1/hg-runtime-2.44.1-arm64.tar.gz"
 const runtimeHash = "646289dd1bcafc99a2f700c0c4545c54f07fdb76c2f873efedc753bbd8b7d9be"
 
@@ -49,6 +67,15 @@ case "${TMPDIR:-}" in
         if [ -w /tmp ]; then export TMPDIR=/tmp; fi ;;
 esac
 `
+	if p.Runtime == "hg-glibc" && p.PackageRevision >= 3 {
+		head += `export SHELL="$dir/shell/bash"
+export PATH="$dir/shell:${PATH:-/usr/bin:/bin}"
+`
+		if p.Command == "claude" {
+			head += `export CLAUDE_CODE_SHELL="$SHELL"
+`
+		}
+	}
 	switch p.Command {
 	case "codex":
 		return head + `exec "$dir/codex" --disable daemon_auto_start --disable daemon_updates "$@"

@@ -52,6 +52,11 @@ var hashRE = regexp.MustCompile(`^[a-f0-9]{64}$`)
 
 func (p Package) validate() error {
 	allowed, ok := policies[p.PackageIdentifier]
+	// Keep legacy standalone receipts readable for upgrades and removals.
+	if p.PackageIdentifier == "OpenAI.Codex" && p.PackageRevision >= 3 {
+		allowed.member = "bin/codex"
+		allowed.urlPattern = strings.Replace(allowed.urlPattern, "/codex-aarch64-", "/codex-package-aarch64-", 1)
+	}
 	if !ok || p.Command != allowed.command || p.Harness != allowed.harness || p.Runtime != allowed.runtime || p.RelativeFilePath != allowed.member ||
 		p.Architecture != "arm64" || p.InstallerType != "tar.gz" || p.NestedInstallerType != "portable" ||
 		p.PackageRevision < 1 || !versionRE.MatchString(p.PackageVersion) || !hashRE.MatchString(p.InstallerSha256) {
