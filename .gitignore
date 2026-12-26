@@ -1,0 +1,5 @@
+/artifacts/
+/dist/
+/harmonyget
+*.tmp
+__pycache__/
