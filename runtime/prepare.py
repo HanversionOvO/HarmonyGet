@@ -56,3 +56,15 @@ replace(linux + 'aarch64/syscall.S', 'ENTRY (syscall)', '''ENTRY (syscall)
 2:  mov x0, #-38
     b 1f
 3:''')
+
+# The PC terminal exposes classic TCGETS/TCSETS, but rejects TCGETS2
+# with EACCES even on a working tty. The ARM64 kernel's legacy struct
+# is the prefix of termios2 without the two explicit speed fields.
+for source in ('isatty.c', 'isatty_nostatus.c', 'tcgetattr.c'):
+    replace(linux + source, 'ioctl, fd, TCGETS2, &k_termios',
+            'ioctl, fd, TCGETS, &k_termios')
+replace(linux + 'tcgetattr.c', 'struct termios2 k_termios;',
+        'struct termios2 k_termios = { 0 };')
+# Retain the extended interface for speeds the legacy ABI cannot encode.
+replace(linux + 'tcsetattr.c', 'if (__ASSUME_TERMIOS2 ||',
+        'if (')

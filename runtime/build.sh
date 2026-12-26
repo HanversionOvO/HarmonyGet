@@ -13,7 +13,7 @@ echo '37f600f2bef3c5e8300147059568b2a2e40a7ad6ccc65ce942556d49429cc667  glibc-2.
 tar -xf glibc-2.44.tar.xz
 python3 "$dir/prepare.py" glibc-2.44
 cp "$dir"/{build.sh,prepare.py} glibc-2.44/
-tar -cJf "$out/hg-runtime-2.44.1-source.tar.xz" glibc-2.44 &
+tar -cJf "$out/hg-runtime-2.44.2-source.tar.xz" glibc-2.44 &
 pack=$!
 mkdir build && cd build
 export CFLAGS="-O2 -g0 -ffile-prefix-map=$build=/usr/src"
@@ -31,5 +31,5 @@ cp ../glibc-2.44/{COPYINGv2,COPYINGv3,COPYING.LESSERv2,COPYING.LIB,LICENSES} "$b
 cd "$build"
 runtime/ld-linux-aarch64.so.1 --library-path "$build/runtime" /usr/bin/true
 wait "$pack"
-tar --sort=name --mtime=@0 --owner=0 --group=0 -czf "$out/hg-runtime-2.44.1-arm64.tar.gz" runtime
+tar --sort=name --mtime=@0 --owner=0 --group=0 -czf "$out/hg-runtime-2.44.2-arm64.tar.gz" runtime
 sha256sum "$out"/*
